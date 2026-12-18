@@ -1,0 +1,4122 @@
+{
+  "rows": [
+    {
+      "title": "Amazon EC2",
+      "summary": "Virtual computers in AWS.",
+      "exam": "Instance types, launch templates, purchasing options, EBS, placement groups and high availability.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "EC2 Auto Scaling",
+      "summary": "Automatically adds or removes servers.",
+      "exam": "Target tracking, scheduled, predictive and step scaling. Replace unhealthy instances across AZs.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "AWS Application Auto Scaling",
+      "summary": "Scales supported application resources.",
+      "exam": "Scale ECS tasks, DynamoDB capacity and other supported resources.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "AWS Lambda",
+      "summary": "Runs code without managing servers.",
+      "exam": "Event triggers, retries, execution roles, cold starts and concurrency.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Lambda reserved concurrency",
+      "summary": "Reserves and limits function concurrency.",
+      "exam": "Protect downstream databases and prevent one function consuming all available concurrency.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Lambda provisioned concurrency",
+      "summary": "Keeps execution environments initialised.",
+      "exam": "Reduce cold-start latency for predictable or latency-sensitive workloads.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Lambda durable functions",
+      "summary": "Supports checkpointed, multi-step execution.",
+      "exam": "Resume progress after interruptions and support long waits.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Amazon ECS",
+      "summary": "AWS-native container orchestration.",
+      "exam": "Task definitions, services, task roles, execution roles and service scaling.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Amazon EKS",
+      "summary": "Managed Kubernetes.",
+      "exam": "Existing Kubernetes applications, pod scaling, node scaling and workload identities.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "AWS Fargate",
+      "summary": "Runs containers without managing worker servers.",
+      "exam": "Choose with ECS or supported EKS workloads to reduce infrastructure management.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Amazon ECR",
+      "summary": "Stores container images.",
+      "exam": "Image scanning, lifecycle policies, immutable tags and cross-Region replication.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "ECS Service Connect",
+      "summary": "Connects ECS microservices.",
+      "exam": "Service discovery, communication and observability.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "AWS Elastic Beanstalk",
+      "summary": "Deploys applications and provisions infrastructure.",
+      "exam": "AWS manages environment provisioning, but it is not completely serverless.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "ECS Anywhere",
+      "summary": "Runs ECS workloads on external infrastructure.",
+      "exam": "Centrally manage supported containers outside AWS.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "EKS Anywhere",
+      "summary": "Runs Kubernetes on your infrastructure.",
+      "exam": "On-premises Kubernetes requirements.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "AWS Graviton",
+      "summary": "ARM-based processors.",
+      "exam": "Better price-performance for compatible applications.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Kubernetes HPA",
+      "summary": "Scales the number of pods.",
+      "exam": "Scaling pods does not automatically provide more worker-node capacity.",
+      "category": "Compute and containers",
+      "page": 3
+    },
+    {
+      "title": "Cluster Autoscaler",
+      "summary": "Adjusts Kubernetes node capacity.",
+      "exam": "Adds infrastructure when pods cannot be scheduled.",
+      "category": "Compute and containers",
+      "page": 4
+    },
+    {
+      "title": "Stateless architecture",
+      "summary": "Keeps application state outside compute.",
+      "exam": "Store sessions in DynamoDB or ElastiCache so servers can be replaced and scaled.",
+      "category": "Compute and containers",
+      "page": 4
+    },
+    {
+      "title": "Multi-tenant architecture",
+      "summary": "One application serves multiple customers.",
+      "exam": "Silo vs pooled resources, tenant isolation, tenant-specific permissions and encryption.",
+      "category": "Compute and containers",
+      "page": 4
+    },
+    {
+      "title": "Amazon SQS Standard",
+      "summary": "A waiting room for messages.",
+      "exam": "At-least-once delivery, best-effort ordering, decoupling and absorbing traffic spikes.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Amazon SQS FIFO",
+      "summary": "An ordered message queue.",
+      "exam": "Ordering within message groups, deduplication and idempotent processing.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "SQS visibility timeout",
+      "summary": "Temporarily hides a message being processed.",
+      "exam": "Set timeout around processing duration; duplicates remain possible.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "SQS long polling",
+      "summary": "Waits for messages to arrive.",
+      "exam": "Reduces unnecessary empty polling requests.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Dead-letter queue (DLQ)",
+      "summary": "Holds messages that repeatedly fail.",
+      "exam": "Isolate failed messages, investigate and redrive.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Amazon SNS",
+      "summary": "Broadcasts messages to subscribers.",
+      "exam": "Fan-out, subscription filtering and SNS-to-SQS architectures.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Amazon EventBridge",
+      "summary": "Routes events using matching rules.",
+      "exam": "Event buses, cross-account routing, cross-Region forwarding, archive/replay and scheduling.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Amazon Kinesis Data Streams",
+      "summary": "Collects continuous streams of data.",
+      "exam": "Shards, partition keys, ordering, retention, replay and enhanced fan-out.",
+      "category": "Messaging and application integration",
+      "page": 4
+    },
+    {
+      "title": "Amazon MSK",
+      "summary": "Managed Apache Kafka.",
+      "exam": "Choose when existing applications require Kafka compatibility.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "Amazon MQ",
+      "summary": "Managed traditional message broker.",
+      "exam": "ActiveMQ/RabbitMQ migration with minimal application changes.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "AWS Step Functions Standard",
+      "summary": "Coordinates durable business workflows.",
+      "exam": "Long-running workflows, human approval, task tokens, retries and audit history.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "AWS Step Functions Express",
+      "summary": "Coordinates short, high-volume workflows.",
+      "exam": "Up to five minutes; different pricing and execution guarantees from Standard.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "Idempotency",
+      "summary": "Repeating an operation does not repeat its business effect.",
+      "exam": "Use unique event IDs and conditional writes to prevent duplicate orders or payments.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "API Gateway WebSocket APIs",
+      "summary": "Provides persistent two-way application communication.",
+      "exam": "Real-time notifications, chat and live dashboards.",
+      "category": "Messaging and application integration",
+      "page": 5
+    },
+    {
+      "title": "Amazon VPC",
+      "summary": "Your private virtual network.",
+      "exam": "CIDR ranges, subnets, route tables and network segmentation.",
+      "category": "VPC and network connectivity",
+      "page": 5
+    },
+    {
+      "title": "Public subnet",
+      "summary": "Subnet with a route to an internet gateway.",
+      "exam": "Resources also require appropriate public addressing and security rules.",
+      "category": "VPC and network connectivity",
+      "page": 5
+    },
+    {
+      "title": "Private subnet",
+      "summary": "Subnet without a direct internet gateway route.",
+      "exam": "NAT for outbound IPv4 internet access or endpoints for AWS services.",
+      "category": "VPC and network connectivity",
+      "page": 5
+    },
+    {
+      "title": "Internet Gateway (IGW)",
+      "summary": "Connects a VPC to the internet.",
+      "exam": "Routing and public IP addressing.",
+      "category": "VPC and network connectivity",
+      "page": 5
+    },
+    {
+      "title": "NAT Gateway",
+      "summary": "Provides outbound connectivity for private IPv4 workloads.",
+      "exam": "No unsolicited inbound connections; consider AZ availability and processing charges.",
+      "category": "VPC and network connectivity",
+      "page": 5
+    },
+    {
+      "title": "Egress-only Internet Gateway",
+      "summary": "Outbound-only IPv6 internet connectivity.",
+      "exam": "Allows outbound connections and response traffic without unsolicited inbound traffic.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "VPC Peering",
+      "summary": "Directly connects two VPCs.",
+      "exam": "No overlapping CIDRs or transitive routing.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS Transit Gateway (TGW)",
+      "summary": "Central network routing hub.",
+      "exam": "Many VPCs, VPN attachments, route tables, segmentation and cross-account sharing.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS PrivateLink",
+      "summary": "Private access to a specific service.",
+      "exam": "Service-level access without full network routing; useful with overlapping CIDRs.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "Amazon VPC Lattice",
+      "summary": "Connects application services across networks.",
+      "exam": "Service discovery, routing, IAM authorisation and cross-account service networks.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS Cloud WAN",
+      "summary": "Centrally manages global networks.",
+      "exam": "Multi-Region network architecture and policy-based segmentation.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "Gateway endpoints",
+      "summary": "Private access to S3 or DynamoDB.",
+      "exam": "Route-table based; no additional gateway endpoint charge. Avoid unnecessary NAT costs.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "Interface endpoints",
+      "summary": "Private access to supported services through ENIs.",
+      "exam": "Private DNS, endpoint security groups, policies and hourly/data charges.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "VPC IPAM",
+      "summary": "Centrally manages IP address allocation.",
+      "exam": "Prevent address overlap and plan CIDR ranges across accounts.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "Security groups",
+      "summary": "Resource-level network access controls.",
+      "exam": "Stateful, allow rules only; response traffic is automatically permitted.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "Network ACLs",
+      "summary": "Subnet-level traffic controls.",
+      "exam": "Stateless, numbered allow/deny rules; configure return traffic.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "VPC Flow Logs",
+      "summary": "Records network traffic metadata.",
+      "exam": "Diagnose accepted/rejected traffic; does not capture packet contents.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "IPv6 and dual stack",
+      "summary": "Supports IPv4 and IPv6 during transition.",
+      "exam": "IPv6 CIDRs, AAAA records, routes, security rules and DNS64/NAT64 where needed.",
+      "category": "VPC and network connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS Direct Connect (DX)",
+      "summary": "Dedicated network connection to AWS.",
+      "exam": "Consistent performance; not encrypted by default. Design redundant connections.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS Site-to-Site VPN",
+      "summary": "Encrypted tunnel connecting networks.",
+      "exam": "IPsec, two tunnels, BGP and backup connectivity.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 6
+    },
+    {
+      "title": "AWS Client VPN",
+      "summary": "Connects individual remote users.",
+      "exam": "Employee remote access rather than data-centre-to-data-centre connectivity.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 6
+    },
+    {
+      "title": "Direct Connect Gateway",
+      "summary": "Extends DX connectivity to supported networks.",
+      "exam": "Connect multiple regional environments through appropriate gateway associations.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 6
+    },
+    {
+      "title": "Private VIF",
+      "summary": "DX virtual interface for private VPC connectivity.",
+      "exam": "Private IP connectivity.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Public VIF",
+      "summary": "DX virtual interface to public AWS endpoints.",
+      "exam": "Access supported public AWS services using DX.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Transit VIF",
+      "summary": "DX virtual interface for Transit Gateway connectivity.",
+      "exam": "Connect DX gateway to TGW architecture.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Route 53 Resolver inbound endpoint",
+      "summary": "Allows on-premises DNS to query AWS DNS.",
+      "exam": "Inbound = queries entering AWS.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Route 53 Resolver outbound endpoint",
+      "summary": "Forwards AWS DNS queries to corporate DNS.",
+      "exam": "Outbound = queries leaving AWS. Use forwarding rules.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Private hosted zones",
+      "summary": "Internal DNS records for associated VPCs.",
+      "exam": "Cross-account VPC associations and split-horizon DNS.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "AWS Outposts",
+      "summary": "AWS infrastructure installed at your premises.",
+      "exam": "Local processing, low latency and data-residency requirements.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "AWS Local Zones",
+      "summary": "AWS infrastructure near metropolitan areas.",
+      "exam": "Low latency to users without installing equipment yourself.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "AWS Storage Gateway",
+      "summary": "Connects local applications to cloud-backed storage.",
+      "exam": "Ongoing hybrid file, volume or tape access.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "AWS DataSync",
+      "summary": "Transfers files and objects between storage systems.",
+      "exam": "Online bulk transfers, scheduled synchronisation and verification.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "AWS Transfer Family",
+      "summary": "Managed file-transfer endpoints.",
+      "exam": "SFTP, FTP, FTPS and AS2 protocol compatibility.",
+      "category": "Hybrid cloud and on-premises connectivity",
+      "page": 7
+    },
+    {
+      "title": "Amazon Route 53",
+      "summary": "DNS and traffic routing.",
+      "exam": "Hosted zones, alias records, health checks and routing policies.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "Amazon CloudFront",
+      "summary": "Global content delivery network.",
+      "exam": "Edge caching, cache keys, TTL, private origins and origin failover.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "CloudFront OAC",
+      "summary": "Origin Access Control.",
+      "exam": "Keep S3 origins private while allowing CloudFront access.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "CloudFront Origin Shield",
+      "summary": "Additional central caching layer.",
+      "exam": "Reduce duplicate origin requests and improve cache efficiency.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "CloudFront Functions",
+      "summary": "Lightweight code at the edge.",
+      "exam": "Simple viewer-request/response changes, redirects and header manipulation.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "Lambda@Edge",
+      "summary": "More capable edge processing.",
+      "exam": "Complex viewer/origin request processing.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 7
+    },
+    {
+      "title": "AWS Global Accelerator",
+      "summary": "Accelerates global traffic using AWS's network.",
+      "exam": "Static anycast IPs, TCP/UDP, regional failover; does not cache content.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Elastic Load Balancing (ELB)",
+      "summary": "Distributes incoming traffic.",
+      "exam": "Select ALB, NLB or GWLB based on protocol and requirements.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Application Load Balancer (ALB)",
+      "summary": "Layer 7 web traffic load balancer.",
+      "exam": "HTTP/HTTPS, host/path routing, redirects and weighted target groups.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Network Load Balancer (NLB)",
+      "summary": "Layer 4 network load balancer.",
+      "exam": "TCP/UDP/TLS, static IPs per AZ and network performance.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Gateway Load Balancer (GWLB)",
+      "summary": "Distributes traffic through security appliances.",
+      "exam": "Third-party firewalls and transparent traffic inspection.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "AWS Load Balancer Controller",
+      "summary": "Provisions supported AWS load balancers for Kubernetes.",
+      "exam": "EKS ingress and service networking.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Amazon API Gateway",
+      "summary": "Managed API front door.",
+      "exam": "REST/HTTP/WebSocket APIs, authentication, throttling and backend integrations.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Simple",
+      "summary": "Basic DNS resolution.",
+      "exam": "Basic DNS resolution.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Weighted",
+      "summary": "Gradual migration, testing and percentage-based traffic distribution.",
+      "exam": "Gradual migration, testing and percentage-based traffic distribution.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Latency-based",
+      "summary": "Route users towards the Region with the lowest measured network latency.",
+      "exam": "Route users towards the Region with the lowest measured network latency.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Failover",
+      "summary": "Active/passive disaster recovery.",
+      "exam": "Active/passive disaster recovery.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Geolocation",
+      "summary": "Route according to the user's geographic location.",
+      "exam": "Route according to the user's geographic location.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Geoproximity",
+      "summary": "Route based on geographic proximity to resources, with optional bias.",
+      "exam": "Route based on geographic proximity to resources, with optional bias.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Multivalue answer",
+      "summary": "Return multiple healthy DNS answers.",
+      "exam": "Return multiple healthy DNS answers.",
+      "category": "Global delivery, DNS and load balancing",
+      "page": 8
+    },
+    {
+      "title": "Amazon S3",
+      "summary": "Stores objects in buckets.",
+      "exam": "Storage classes, versioning, encryption, replication, bucket policies and lifecycle rules.",
+      "category": "Storage services",
+      "page": 8
+    },
+    {
+      "title": "Amazon EBS",
+      "summary": "Persistent virtual disk for EC2.",
+      "exam": "AZ scope, snapshots, IOPS, throughput and volume types.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Amazon EFS",
+      "summary": "Shared elastic Linux file system.",
+      "exam": "NFS, multi-AZ Regional storage, access points and lifecycle management.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Amazon FSx",
+      "summary": "Managed specialist file systems.",
+      "exam": "Choose the appropriate file system from the four options below.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "FSx for Windows File Server",
+      "summary": "Windows shared file storage.",
+      "exam": "SMB, Active Directory and NTFS permissions.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "FSx for Lustre",
+      "summary": "High-performance parallel file system.",
+      "exam": "HPC, machine learning and large-scale data processing; S3 integration.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "FSx for NetApp ONTAP",
+      "summary": "Enterprise multi-protocol storage.",
+      "exam": "NFS, SMB, iSCSI, snapshots and existing NetApp compatibility.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "FSx for OpenZFS",
+      "summary": "Managed ZFS-compatible file system.",
+      "exam": "Low-latency NFS, snapshots and clones.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 versioning",
+      "summary": "Keeps multiple object versions.",
+      "exam": "Recover overwritten or deleted objects; versioning alone is not immutable protection.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 Object Lock",
+      "summary": "Prevents deletion or modification of protected object versions.",
+      "exam": "WORM storage, governance mode, compliance mode and legal holds.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 CRR",
+      "summary": "Cross-Region Replication.",
+      "exam": "Disaster recovery, regional access and compliance.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 SRR",
+      "summary": "Same-Region Replication.",
+      "exam": "Separate copies in the same Region.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 Lifecycle",
+      "summary": "Automatically transitions or expires objects.",
+      "exam": "Reduce long-term storage costs.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 presigned URLs",
+      "summary": "Temporary access to a specific object.",
+      "exam": "Controlled uploads/downloads without making the bucket public.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Amazon Data Lifecycle Manager",
+      "summary": "Automates EBS snapshot and AMI lifecycles.",
+      "exam": "EC2/EBS-focused backup retention.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "AWS Backup",
+      "summary": "Centralised backup management.",
+      "exam": "Multiple services, cross-account backups, retention, restore testing and Vault Lock.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Storage Gateway File Gateway",
+      "summary": "S3-backed file access.",
+      "exam": "Hybrid NFS/SMB file storage.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Storage Gateway Volume Gateway",
+      "summary": "Cloud-backed block storage.",
+      "exam": "Existing iSCSI workloads.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "Storage Gateway Tape Gateway",
+      "summary": "Virtual tape library.",
+      "exam": "Replace physical backup tapes.",
+      "category": "Storage services",
+      "page": 9
+    },
+    {
+      "title": "S3 Standard",
+      "summary": "Frequently accessed data",
+      "exam": "Everyday cupboard",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "S3 Intelligent-Tiering",
+      "summary": "Unknown or changing access frequency",
+      "exam": "Automatic sorting",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "S3 Standard-IA",
+      "summary": "Infrequent access requiring multi-AZ resilience",
+      "exam": "Occasionally used cupboard",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "S3 One Zone-IA",
+      "summary": "Infrequent, replaceable data",
+      "exam": "One storage room",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "Glacier Instant Retrieval",
+      "summary": "Rarely accessed archive needing immediate retrieval",
+      "exam": "Fast archive",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "Glacier Flexible Retrieval",
+      "summary": "Archive that can wait minutes or hours",
+      "exam": "Slow archive",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "Glacier Deep Archive",
+      "summary": "Long-term retention with hours-long retrieval acceptable",
+      "exam": "Deep vault",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "S3 Express One Zone",
+      "summary": "Very low-latency supported object workloads",
+      "exam": "Fast local storage",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "gp3",
+      "summary": "General-purpose SSD; tune IOPS and throughput independently of capacity.",
+      "exam": "General-purpose SSD; tune IOPS and throughput independently of capacity.",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "gp2",
+      "summary": "General-purpose SSD; performance is tied more closely to volume size.",
+      "exam": "General-purpose SSD; performance is tied more closely to volume size.",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "io2 / io1",
+      "summary": "High-performance, IOPS-intensive databases.",
+      "exam": "High-performance, IOPS-intensive databases.",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "st1",
+      "summary": "Frequently accessed large sequential HDD workloads.",
+      "exam": "Frequently accessed large sequential HDD workloads.",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "sc1",
+      "summary": "Infrequently accessed sequential HDD workloads.",
+      "exam": "Infrequently accessed sequential HDD workloads.",
+      "category": "Storage services",
+      "page": 10
+    },
+    {
+      "title": "Amazon RDS",
+      "summary": "Managed relational SQL database.",
+      "exam": "Engine compatibility, Multi-AZ, read replicas, backups and encryption.",
+      "category": "Databases and caching",
+      "page": 10
+    },
+    {
+      "title": "Amazon Aurora",
+      "summary": "Cloud-optimised MySQL/Postg reSQL-compatible database.",
+      "exam": "Distributed storage, reader endpoints, failover and global architecture.",
+      "category": "Databases and caching",
+      "page": 10
+    },
+    {
+      "title": "Aurora Global Database",
+      "summary": "Aurora database spanning Regions.",
+      "exam": "Regional read access, cross-Region replication and disaster recovery.",
+      "category": "Databases and caching",
+      "page": 10
+    },
+    {
+      "title": "Aurora Serverless",
+      "summary": "Automatically adjusts database capacity.",
+      "exam": "Variable workloads and reduced capacity management.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Aurora I/O-Optimized",
+      "summary": "Alternative Aurora pricing configuration.",
+      "exam": "Potential savings for I/O-intensive databases.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "RDS Multi-AZ",
+      "summary": "Database redundancy across AZs.",
+      "exam": "Traditional DB instance standby is for failover; Multi-AZ DB clusters have readable standbys.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "RDS read replicas",
+      "summary": "Additional database copies for reading.",
+      "exam": "Offload read traffic; usually asynchronous replication.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "RDS Proxy",
+      "summary": "Manages and pools database connections.",
+      "exam": "Protect databases from excessive connections, particularly from Lambda.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon DynamoDB",
+      "summary": "Serverless key-value/document database.",
+      "exam": "Partition keys, sort keys, indexes, capacity modes, transactions and Streams.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB on-demand",
+      "summary": "Request-based database capacity.",
+      "exam": "Unpredictable or variable workloads.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB provisioned",
+      "summary": "Configured read/write capacity.",
+      "exam": "Predictable workloads and capacity auto scaling.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB global tables",
+      "summary": "Multi-Region DynamoDB replication.",
+      "exam": "Multi-Region applications and consistency requirements.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB GSI",
+      "summary": "Global Secondary Index.",
+      "exam": "Queries using alternative partition and sort keys; eventually consistent reads.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB LSI",
+      "summary": "Local Secondary Index.",
+      "exam": "Same partition key with an alternative sort key.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB Streams",
+      "summary": "Captures item-level changes.",
+      "exam": "Trigger event-driven processing when items change.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB TTL",
+      "summary": "Automatically expires items.",
+      "exam": "Remove expired records asynchronously.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "DynamoDB DAX",
+      "summary": "In-memory cache for DynamoDB.",
+      "exam": "Accelerates eventually consistent reads to microsecond-level latency.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon ElastiCache",
+      "summary": "Fast in-memory caching.",
+      "exam": "Reduce database load, store sessions and accelerate repeated reads.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon MemoryDB",
+      "summary": "Durable in-memory database.",
+      "exam": "In-memory speed with durable primary database storage.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon DocumentDB",
+      "summary": "MongoDB-compatible document database.",
+      "exam": "Flexible document-based workloads; check compatibility.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon Neptune",
+      "summary": "Graph database.",
+      "exam": "Relationships, fraud networks and knowledge graphs.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon Keyspaces",
+      "summary": "Cassandra-compatible database.",
+      "exam": "Wide-column workloads and existing Cassandra applications.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon Timestream",
+      "summary": "Time-series database.",
+      "exam": "Timestamped measurements and temporal analysis.",
+      "category": "Databases and caching",
+      "page": 11
+    },
+    {
+      "title": "Amazon Redshift",
+      "summary": "Analytical data warehouse.",
+      "exam": "Large SQL analytics and reporting, not ordinary transactional applications.",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Traditional SQL and transactions",
+      "summary": "RDS / Aurora",
+      "exam": "RDS / Aurora",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Millions of predictable key-based requests",
+      "summary": "DynamoDB",
+      "exam": "DynamoDB",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Existing MongoDB application",
+      "summary": "DocumentDB",
+      "exam": "DocumentDB",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Social relationships or fraud networks",
+      "summary": "Neptune",
+      "exam": "Neptune",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Existing Cassandra application",
+      "summary": "Keyspaces",
+      "exam": "Keyspaces",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Timestamped measurements",
+      "summary": "Timestream",
+      "exam": "Timestream",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Business intelligence and large analytical queries",
+      "summary": "Redshift",
+      "exam": "Redshift",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Temporary data caching",
+      "summary": "ElastiCache",
+      "exam": "ElastiCache",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Durable in-memory primary database",
+      "summary": "MemoryDB",
+      "exam": "MemoryDB",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Accelerate DynamoDB reads",
+      "summary": "DAX",
+      "exam": "DAX",
+      "category": "Databases and caching",
+      "page": 12
+    },
+    {
+      "title": "Amazon Athena",
+      "summary": "Serverless SQL queries against S3.",
+      "exam": "Ad hoc analytics; partitions, compression and columnar formats reduce scanning costs.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "AWS Glue",
+      "summary": "Serverless data integration and ETL.",
+      "exam": "Crawlers, jobs, transformations and Data Catalog.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "Glue Data Catalog",
+      "summary": "Central metadata catalogue.",
+      "exam": "Stores table definitions for Athena, EMR and other services.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "AWS Lake Formation",
+      "summary": "Data lake governance.",
+      "exam": "Fine-grained table, column and row permissions; cross-account sharing.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "Amazon EMR",
+      "summary": "Managed big-data processing.",
+      "exam": "Spark/Hadoop workloads, distributed transformations and processing flexibility.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "Amazon Redshift",
+      "summary": "Managed data warehouse.",
+      "exam": "Large analytical workloads, provisioned/serverless options and data sharing.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "Redshift Spectrum",
+      "summary": "Queries external S3 data from Redshift.",
+      "exam": "Combine warehouse tables and data lake data.",
+      "category": "Analytics and data engineering",
+      "page": 12
+    },
+    {
+      "title": "Amazon Kinesis Data Streams",
+      "summary": "Real-time streaming ingestion.",
+      "exam": "Replay, partition keys and multiple consumers.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Amazon MSK",
+      "summary": "Managed Kafka streaming.",
+      "exam": "Kafka compatibility and consumer groups.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Amazon AppFlow",
+      "summary": "Transfers data between SaaS and AWS.",
+      "exam": "Managed connectors, e.g. Salesforce data into S3.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Amazon OpenSearch Service",
+      "summary": "Search and analytics engine.",
+      "exam": "Full-text search, log analytics and vector search.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Amazon QuickSight",
+      "summary": "Business intelligence visualisation.",
+      "exam": "Dashboards, SPICE caching, direct queries and row-level security.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "AWS Clean Rooms",
+      "summary": "Secure collaborative analytics.",
+      "exam": "Analyse combined datasets without directly sharing raw data.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Apache Iceberg",
+      "summary": "Open analytical table format.",
+      "exam": "Transactions, snapshots and schema evolution in lakehouse architectures.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Data lake",
+      "summary": "Central storage for diverse datasets.",
+      "exam": "S3, raw/processed zones, catalogue and fine-grained permissions.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Data warehouse",
+      "summary": "Structured analytical database.",
+      "exam": "Redshift for reporting and analytical SQL.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Lakehouse",
+      "summary": "Combines lake storage with warehouse-like table capabilities.",
+      "exam": "S3, Iceberg, Glue, Lake Formation and analytical engines.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "Parquet / ORC",
+      "summary": "Column-oriented file formats.",
+      "exam": "Reduce data scanned by analytical queries.",
+      "category": "Analytics and data engineering",
+      "page": 13
+    },
+    {
+      "title": "AWS IAM",
+      "summary": "Controls access to AWS resources.",
+      "exam": "Users, groups, roles, policies, least privilege and policy evaluation.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IAM user",
+      "summary": "Identity with its own credentials.",
+      "exam": "Avoid unnecessary long-lived access keys.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IAM role",
+      "summary": "Assumable identity with permissions.",
+      "exam": "Temporary credentials, trust policies and cross-account access.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "AWS STS",
+      "summary": "Issues temporary AWS credentials.",
+      "exam": "AssumeRole and federation.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IAM Identity Center",
+      "summary": "Workforce single sign-on.",
+      "exam": "Employees accessing multiple AWS accounts; permission sets and external identity providers.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "Amazon Cognito user pools",
+      "summary": "Application user authentication.",
+      "exam": "Customer sign-in, sign-up, federation and JWT tokens.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "Amazon Cognito identity pools",
+      "summary": "Provides temporary AWS credentials to app users.",
+      "exam": "Direct, restricted AWS access such as user-specific S3 uploads.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "AWS Directory Service",
+      "summary": "Managed or connected Active Directory.",
+      "exam": "Windows domain workloads, AD trust and AD Connector.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IAM Roles Anywhere",
+      "summary": "Temporary credentials for workloads outside AWS.",
+      "exam": "X.509 certificates and trusted certificate authorities.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IAM Access Analyzer",
+      "summary": "Analyses access policies and potential exposure.",
+      "exam": "Identify public/external access and validate policies.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "Amazon Verified Permissions",
+      "summary": "Application authorisation service.",
+      "exam": "Fine-grained Cedar policy decisions.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "AWS Verified Access",
+      "summary": "Identity-aware access to private applications.",
+      "exam": "User identity/device posture without broad VPN access.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "EKS Pod Identity",
+      "summary": "Assigns AWS permissions to Kubernetes workloads.",
+      "exam": "Avoid using broad shared worker-node credentials.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "IRSA",
+      "summary": "IAM roles for Kubernetes service accounts.",
+      "exam": "OIDC-based workload identity.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "SAML 2.0",
+      "summary": "Enterprise identity federation protocol.",
+      "exam": "Corporate identity provider and workforce SSO.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "OIDC",
+      "summary": "Identity layer built on OAuth 2.0.",
+      "exam": "Authentication and supported workload federation.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "OAuth 2.0",
+      "summary": "Delegated authorisation framework.",
+      "exam": "Access tokens and delegated access.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "SCIM",
+      "summary": "Automates identity provisioning.",
+      "exam": "Synchronise users and groups, not authenticate them.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "ABAC",
+      "summary": "Attribute-based access control.",
+      "exam": "Match principal and resource tags.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "RBAC",
+      "summary": "Role-based access control.",
+      "exam": "Permissions assigned according to job roles.",
+      "category": "IAM, identity and access management",
+      "page": 14
+    },
+    {
+      "title": "Identity-based policy",
+      "summary": "Permissions attached to a user, group or role.",
+      "exam": "Can grant permissions.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Resource-based policy",
+      "summary": "Access to a particular resource.",
+      "exam": "Can grant access to supported principals.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Trust policy",
+      "summary": "Who can assume a role.",
+      "exam": "Does not determine all actions the role can perform.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Service Control Policy (SCP)",
+      "summary": "Maximum permissions of member-account principals.",
+      "exam": "Does not grant permissions.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Resource Control Policy (RCP)",
+      "summary": "Access limits on supported resources.",
+      "exam": "Resource-side organisational guardrail.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Permissions boundary",
+      "summary": "Maximum identity-based permissions of a user or role.",
+      "exam": "Useful when delegating IAM role creation.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Session policy",
+      "summary": "Limits a temporary role session.",
+      "exam": "Restricts rather than expands the role's permissions.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "VPC endpoint policy",
+      "summary": "Controls requests made through an endpoint.",
+      "exam": "Does not replace IAM and resource policies.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "External ID",
+      "summary": "Protects third-party cross-account role assumptions.",
+      "exam": "Helps prevent the confused deputy problem.",
+      "category": "IAM, identity and access management",
+      "page": 15
+    },
+    {
+      "title": "Amazon GuardDuty",
+      "summary": "Threat detection service.",
+      "exam": "Suspicious API activity, compromised credentials and malicious behaviour.",
+      "category": "Security, encryption and compliance",
+      "page": 15
+    },
+    {
+      "title": "Amazon Inspector",
+      "summary": "Vulnerability scanning service.",
+      "exam": "CVEs in supported EC2 instances, ECR images and Lambda functions.",
+      "category": "Security, encryption and compliance",
+      "page": 15
+    },
+    {
+      "title": "AWS Security Hub",
+      "summary": "Central security findings and posture management.",
+      "exam": "Aggregate findings, security standards and delegated administration.",
+      "category": "Security, encryption and compliance",
+      "page": 15
+    },
+    {
+      "title": "Amazon Security Lake",
+      "summary": "Central security data lake.",
+      "exam": "Normalises supported security logs for analysis and investigation.",
+      "category": "Security, encryption and compliance",
+      "page": 15
+    },
+    {
+      "title": "AWS CloudTrail",
+      "summary": "Records AWS API activity.",
+      "exam": "Who performed an action, when and from where; organisation trails and data events.",
+      "category": "Security, encryption and compliance",
+      "page": 15
+    },
+    {
+      "title": "AWS Config",
+      "summary": "Records resource configuration and compliance.",
+      "exam": "Configuration history, rules, aggregators, conformance packs and remediation.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS WAF",
+      "summary": "Web application firewall.",
+      "exam": "SQL injection, cross-site scripting, rate-based rules and managed rule groups.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Shield",
+      "summary": "DDoS protection.",
+      "exam": "Shield Standard vs Advanced and enhanced protection for eligible resources.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Network Firewall",
+      "summary": "Managed network traffic inspection.",
+      "exam": "Stateful/stateless filtering and centralised inspection architectures.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS KMS",
+      "summary": "Manages cryptographic keys.",
+      "exam": "Customer-managed keys, key policies, grants, rotation and envelope encryption.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS CloudHSM",
+      "summary": "Dedicated hardware security modules.",
+      "exam": "Dedicated cryptographic control and specialist regulatory requirements.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Certificate Manager (ACM)",
+      "summary": "Manages TLS certificates.",
+      "exam": "HTTPS certificates for supported services such as ALB and CloudFront.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Private CA",
+      "summary": "Private certificate authority.",
+      "exam": "Internal certificates, private PKI and mutual TLS.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Secrets Manager",
+      "summary": "Securely stores and rotates secrets.",
+      "exam": "Database credentials, API keys and supported automatic rotation.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "SSM Parameter Store",
+      "summary": "Stores configuration and secure parameters.",
+      "exam": "Configuration values and encrypted SecureString parameters.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "AWS Artifact",
+      "summary": "Provides AWS compliance documentation.",
+      "exam": "Obtain AWS audit reports and supported compliance agreements.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "ML-DSA",
+      "summary": "Post-quantum digital signature algorithm.",
+      "exam": "Protect authenticity and integrity against future quantum threats.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "ML-KEM",
+      "summary": "Post-quantum key establishment mechanism.",
+      "exam": "Establish shared cryptographic secrets.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "DNSSEC",
+      "summary": "Digitally validates DNS responses.",
+      "exam": "Protects DNS integrity and authenticity against DNS spoofing.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "TLS / HTTPS",
+      "summary": "Encrypts network communication.",
+      "exam": "Encryption in transit and certificate validation.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "Data residency",
+      "summary": "Controls where data is stored and processed.",
+      "exam": "Region restrictions, replication, backups, logs and inference routing.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "Shared responsibility model",
+      "summary": "Divides security duties between AWS and customers.",
+      "exam": "AWS secures cloud infrastructure; customers secure their data, permissions and configurations.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "Threat modelling",
+      "summary": "Identifies security risks and mitigations.",
+      "exam": "Trust boundaries, entry points, least privilege and defence in depth.",
+      "category": "Security, encryption and compliance",
+      "page": 16
+    },
+    {
+      "title": "Encryption at rest",
+      "summary": "Protect stored data using encryption.",
+      "exam": "Protect stored data using encryption.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Encryption in transit",
+      "summary": "Protect data moving between systems using TLS or another suitable protocol.",
+      "exam": "Protect data moving between systems using TLS or another suitable protocol.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "SSE-S3",
+      "summary": "S3 manages the encryption keys.",
+      "exam": "S3 manages the encryption keys.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "SSE-KMS",
+      "summary": "KMS provides key management and additional access control and auditing.",
+      "exam": "KMS provides key management and additional access control and auditing.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "DSSE-KMS",
+      "summary": "Dual-layer server-side encryption using KMS.",
+      "exam": "Dual-layer server-side encryption using KMS.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Client-side encryption",
+      "summary": "Encrypt data before uploading it to AWS.",
+      "exam": "Encrypt data before uploading it to AWS.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Envelope encryption",
+      "summary": "Encrypt data with a data key, then protect that key using KMS.",
+      "exam": "Encrypt data with a data key, then protect that key using KMS.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "KMS customer-managed keys",
+      "summary": "Greater control over key policies, lifecycle and supported rotation.",
+      "exam": "Greater control over key policies, lifecycle and supported rotation.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "KMS multi-Region keys",
+      "summary": "Related keys across Regions support compatible cryptographic operations. They do not replicate application data.",
+      "exam": "Related keys across Regions support compatible cryptographic operations. They do not replicate application data.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Cross-account KMS",
+      "summary": "Requires appropriate key-side and caller-side permissions or grants.",
+      "exam": "Requires appropriate key-side and caller-side permissions or grants.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "ACM with CloudFront",
+      "summary": "CloudFront viewer certificates from ACM must be in us-east-1.",
+      "exam": "CloudFront viewer certificates from ACM must be in us-east-1.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "ACM with ALB",
+      "summary": "Certificate must be in the load balancer's Region.",
+      "exam": "Certificate must be in the load balancer's Region.",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "GuardDuty",
+      "summary": "Is someone attacking us?",
+      "exam": "Security guard",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Inspector",
+      "summary": "Do we have vulnerable software?",
+      "exam": "Vulnerability inspector",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "CloudTrail",
+      "summary": "Who performed this action?",
+      "exam": "CCTV recording",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Config",
+      "summary": "Is this resource configured correctly?",
+      "exam": "Compliance inspector",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Security Hub",
+      "summary": "What security findings do we have?",
+      "exam": "Security control room",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "Security Lake",
+      "summary": "Where can we analyse security logs?",
+      "exam": "Evidence archive",
+      "category": "Security, encryption and compliance",
+      "page": 17
+    },
+    {
+      "title": "AWS Organizations",
+      "summary": "Manages multiple AWS accounts.",
+      "exam": "Organisational units, consolidated billing, policies and delegated administration.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Organisational Units (OUs)",
+      "summary": "Groups AWS accounts.",
+      "exam": "Apply policies to groups such as Production, Development and Security.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "AWS Control Tower",
+      "summary": "Establishes a governed multi-account environment.",
+      "exam": "Landing zones, preventive, detective and proactive controls.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Control Tower Account Factory",
+      "summary": "Automates account provisioning.",
+      "exam": "Create standardised accounts with governance already configured.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "AWS Resource Access Manager (RAM)",
+      "summary": "Shares AWS resources across accounts.",
+      "exam": "Shared subnets, Transit Gateways, Resolver rules and supported resources.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Delegated administration",
+      "summary": "Assigns service administration to member accounts.",
+      "exam": "Central security management without using the management account for everything.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "CloudTrail organisation trail",
+      "summary": "Central audit logging across accounts.",
+      "exam": "Send logs to a restricted central S3 bucket.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "AWS Config aggregator",
+      "summary": "Central configuration visibility.",
+      "exam": "Aggregation does not automatically enable Config recording in source accounts.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Config conformance packs",
+      "summary": "Collections of compliance rules and remediation actions.",
+      "exam": "Consistent compliance monitoring.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Security Hub CSPM",
+      "summary": "Cloud security posture management.",
+      "exam": "Centralised security standards and findings.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Preventive controls",
+      "summary": "Stop prohibited actions.",
+      "exam": "SCPs and other preventive mechanisms.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Detective controls",
+      "summary": "Identify non-compliant resources.",
+      "exam": "AWS Config and security monitoring.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Proactive controls",
+      "summary": "Validate supported resources before provisioning.",
+      "exam": "CloudFormation Hooks and Control Tower proactive controls.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Service Quotas",
+      "summary": "Manages supported AWS service limits.",
+      "exam": "Plan capacity and request increases before migrations or failover.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Tag policies",
+      "summary": "Standardises supported resource tags.",
+      "exam": "Consistent names and values; does not universally require tags to exist.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "Cost allocation tags",
+      "summary": "Attributes spending to business units or projects.",
+      "exam": "Activate billing tags and enforce tagging through suitable controls.",
+      "category": "Multi-account management and governance",
+      "page": 18
+    },
+    {
+      "title": "On-Demand Instances",
+      "summary": "Pay for usage without a term commitment.",
+      "exam": "Short-term, unpredictable workloads.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Reserved Instances (RIs)",
+      "summary": "Discount for eligible committed usage.",
+      "exam": "Predictable workloads; distinguish regional and zonal EC2 RIs.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Compute Savings Plans",
+      "summary": "Commit to hourly compute spending.",
+      "exam": "Flexibility across eligible EC2, Fargate and Lambda usage.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "EC2 Instance Savings Plans",
+      "summary": "Narrower EC2 spending commitment.",
+      "exam": "Predictable instance family and Region.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Database Savings Plans",
+      "summary": "Commitment-based discounts for eligible databases.",
+      "exam": "Compare with reserved database capacity and changing usage.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Spot Instances",
+      "summary": "Discounted spare EC2 capacity.",
+      "exam": "Interruptible workloads such as batch processing and CI builds.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Fargate Spot",
+      "summary": "Discounted interruptible ECS container compute.",
+      "exam": "Fault-tolerant ECS tasks.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "Capacity Reservations",
+      "summary": "Reserves EC2 capacity with specified attributes.",
+      "exam": "Matching capacity in an AZ; not automatically a discount.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "AWS Compute Optimizer",
+      "summary": "Rightsizing recommendations.",
+      "exam": "Analyse resource utilisation before resizing.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "AWS Cost Explorer",
+      "summary": "Visualises spending and forecasts.",
+      "exam": "Historical costs and quick cost investigation.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "AWS Cost and Usage Report (CUR)",
+      "summary": "Detailed billing information.",
+      "exam": "Line-item analysis, chargeback and Athena reporting.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "AWS Cost Categories",
+      "summary": "Groups spending into business categories.",
+      "exam": "Department-level and project-level reporting.",
+      "category": "Cost optimisation and financial management",
+      "page": 19
+    },
+    {
+      "title": "AWS Budgets",
+      "summary": "Spending threshold alerts.",
+      "exam": "Actual/forecast alerts and supported actions; not a guaranteed spending cap.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "AWS Cost Anomaly Detection",
+      "summary": "Detects unusual spending.",
+      "exam": "Unexpected spikes in cloud expenditure.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Consolidated billing",
+      "summary": "Combines billing across AWS accounts.",
+      "exam": "Central payer and eligible discount sharing.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Chargeback",
+      "summary": "Bills teams for allocated costs.",
+      "exam": "CUR, tags, accounts and Cost Categories.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Showback",
+      "summary": "Shows teams their spending without charging them directly.",
+      "exam": "Financial visibility and accountability.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Split cost allocation",
+      "summary": "Attributes shared infrastructure costs.",
+      "exam": "Supported container workloads and tenant-level reporting.",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "EC2 instances are consistently underutilised",
+      "summary": "Compute Optimizer and rightsizing",
+      "exam": "Compute Optimizer and rightsizing",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Predictable compute baseline",
+      "summary": "Savings Plans or Reserved Instances",
+      "exam": "Savings Plans or Reserved Instances",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Interruptible data-processing jobs",
+      "summary": "Spot Instances",
+      "exam": "Spot Instances",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "EC2 capacity must be guaranteed for critical workloads",
+      "summary": "Capacity Reservations",
+      "exam": "Capacity Reservations",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Private instances incur NAT charges when accessing S3",
+      "summary": "S3 gateway endpoint",
+      "exam": "S3 gateway endpoint",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Repeated downloads by global customers",
+      "summary": "CloudFront",
+      "exam": "CloudFront",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Unknown S3 access patterns",
+      "summary": "Intelligent-Tiering",
+      "exam": "Intelligent-Tiering",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Seven-year archive with flexible retrieval time",
+      "summary": "Glacier Deep Archive",
+      "exam": "Glacier Deep Archive",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Excessive Aurora I/O charges",
+      "summary": "Evaluate Aurora I/O-Optimized",
+      "exam": "Evaluate Aurora I/O-Optimized",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Expensive general-purpose EBS volumes",
+      "summary": "Evaluate gp3 and rightsize performance",
+      "exam": "Evaluate gp3 and rightsize performance",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Unpredictable DynamoDB traffic",
+      "summary": "On-demand capacity",
+      "exam": "On-demand capacity",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Stable DynamoDB traffic",
+      "summary": "Provisioned capacity with suitable scaling",
+      "exam": "Provisioned capacity with suitable scaling",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Excessive cross-AZ traffic charges",
+      "summary": "AZ-aware routing, while preserving resilience",
+      "exam": "AZ-aware routing, while preserving resilience",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "Unnecessary monitoring costs",
+      "summary": "Log filtering, retention, metric aggregation and trace sampling",
+      "exam": "Log filtering, retention, metric aggregation and trace sampling",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "High generative AI expenditure",
+      "summary": "Smaller suitable models, token limits, caching and batching",
+      "exam": "Smaller suitable models, token limits, caching and batching",
+      "category": "Cost optimisation and financial management",
+      "page": 20
+    },
+    {
+      "title": "AWS Transform MGN",
+      "summary": "Migrates existing servers into AWS.",
+      "exam": "Lift-and-shift, continuous block replication, test launches and cutover. Formerly Application Migration Service.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Transform",
+      "summary": "AI-assisted enterprise migration and modernisation.",
+      "exam": "Supported VMware, legacy application and mainframe transformation.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Database Migration Service (DMS)",
+      "summary": "Migrates database data.",
+      "exam": "Full load, change data capture (CDC) and low-downtime cutover.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Schema Conversion Tool (SCT)",
+      "summary": "Converts database schemas.",
+      "exam": "Heterogeneous database migrations, such as Oracle to PostgreSQL.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS DataSync",
+      "summary": "Moves files and objects.",
+      "exam": "Automated online data migration and verification.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Transfer Family",
+      "summary": "Managed file-transfer protocols.",
+      "exam": "Preserve partner SFTP/FTPS/FTP/AS2 workflows.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Storage Gateway",
+      "summary": "Connects on-premises storage with AWS.",
+      "exam": "Ongoing hybrid access rather than just a one-off migration.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "AWS Data Transfer Terminal",
+      "summary": "Physical high-speed data-transfer facility.",
+      "exam": "Large transfers where taking storage devices to an AWS transfer location is appropriate.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Migration waves",
+      "summary": "Groups applications into migration batches.",
+      "exam": "Dependency mapping, testing, cutover and rollback planning.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Strangler fig pattern",
+      "summary": "Gradually replaces legacy application components.",
+      "exam": "Incremental modernisation without a complete application rewrite at once.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Rehost",
+      "summary": "Move without major changes",
+      "exam": "VM to EC2",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Replatform",
+      "summary": "Make limited improvements",
+      "exam": "Self-managed MySQL to RDS",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Refactor",
+      "summary": "Redesign the application",
+      "exam": "Monolith to serverless microservices",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Repurchase",
+      "summary": "Replace the product",
+      "exam": "Existing CRM to SaaS CRM",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Relocate",
+      "summary": "Move the existing platform largely unchanged",
+      "exam": "Supported virtualisation environment migration",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Retain",
+      "summary": "Keep the workload where it is",
+      "exam": "Regulatory or dependency requirements",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "Retire",
+      "summary": "Remove unnecessary applications",
+      "exam": "Decommission unused software",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 21
+    },
+    {
+      "title": "RTO",
+      "summary": "Recovery Time Objective.",
+      "exam": "Maximum acceptable time to restore service.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "RPO",
+      "summary": "Recovery Point Objective.",
+      "exam": "Maximum acceptable data loss measured in time.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS Elastic Disaster Recovery (DRS)",
+      "summary": "Continuously replicates servers for recovery.",
+      "exam": "Low-cost staging infrastructure, recovery launches and failback.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS Backup",
+      "summary": "Centrally manages backups.",
+      "exam": "Cross-account and cross-Region copies, retention and restore testing.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS Backup Vault Lock",
+      "summary": "Protects backup recovery points.",
+      "exam": "Governance/compliance modes and immutable retention.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "S3 Object Lock",
+      "summary": "Protects object versions from deletion.",
+      "exam": "Governance, compliance and legal hold.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "EBS snapshot lock",
+      "summary": "Prevents deletion of protected EBS snapshots.",
+      "exam": "Retention and ransomware protection.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS Resilience Hub",
+      "summary": "Assesses an application's resilience.",
+      "exam": "Compare architecture against RTO/RPO policies and identify gaps.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS Fault Injection Service (FIS)",
+      "summary": "Introduces controlled failures.",
+      "exam": "Chaos engineering, experiment templates and alarm-based stop conditions.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Amazon Application Recovery Controller (ARC)",
+      "summary": "Helps coordinate application recovery.",
+      "exam": "Routing controls, safety rules and supported recovery capabilities.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Route 53 health checks",
+      "summary": "Checks endpoint health for DNS routing.",
+      "exam": "Regional failover and DNS TTL limitations.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Multi-AZ architecture",
+      "summary": "Runs workloads across Availability Zones.",
+      "exam": "Protect against AZ failure.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Multi-Region architecture",
+      "summary": "Runs or replicates workloads across Regions.",
+      "exam": "Protect against regional outages.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Multi-cluster architecture",
+      "summary": "Uses separate ECS/EKS environments.",
+      "exam": "Independent regional deployment, replicated data and failover.",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Backup and restore",
+      "summary": "Restore backups and rebuild infrastructure.",
+      "exam": "Lowest",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Pilot light",
+      "summary": "Critical data and core components are maintained; provision application capacity during recovery.",
+      "exam": "Lower",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Warm standby",
+      "summary": "A complete but smaller working environment is already running.",
+      "exam": "Higher",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "Multi-site active/active",
+      "summary": "Multiple Regions actively serve production traffic.",
+      "exam": "Highest",
+      "category": "Migration, disaster recovery and resilience",
+      "page": 22
+    },
+    {
+      "title": "AWS CloudFormation",
+      "summary": "Deploys infrastructure using templates.",
+      "exam": "Stacks, dependencies, change sets, rollback and drift detection.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "CloudFormation StackSets",
+      "summary": "Deploys stacks across accounts and Regions.",
+      "exam": "Consistent infrastructure deployment across an organisation.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "CloudFormation Hooks",
+      "summary": "Validates supported resource operations before deployment.",
+      "exam": "Prevent non-compliant infrastructure from being provisioned.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS CDK",
+      "summary": "Defines infrastructure using programming languages.",
+      "exam": "Generates CloudFormation templates.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "CDK aspects",
+      "summary": "Applies checks or modifications to construct trees.",
+      "exam": "Infrastructure standards and policy-as-code validation.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "CloudFormation drift detection",
+      "summary": "Identifies supported changes outside templates.",
+      "exam": "Detect manual modifications to deployed infrastructure.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "CloudFormation change sets",
+      "summary": "Previews stack changes.",
+      "exam": "Review possible resource replacement before deployment.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS CodeCommit",
+      "summary": "Managed Git repository.",
+      "exam": "Source code storage and version control.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS CodeBuild",
+      "summary": "Builds and tests application code.",
+      "exam": "Buildspec files, testing, security scans and artefact creation.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS CodeDeploy",
+      "summary": "Automates application releases.",
+      "exam": "EC2, Lambda and ECS deployment strategies and rollback.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS CodePipeline",
+      "summary": "Coordinates CI/CD stages.",
+      "exam": "Source, build, test, approval and deployment orchestration.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "AWS Signer",
+      "summary": "Supports signing of code and supported artefacts.",
+      "exam": "Validate integrity and trusted provenance.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "Cross-account CI/CD",
+      "summary": "Deploys applications into different AWS accounts.",
+      "exam": "IAM role delegation, encrypted artefacts and KMS access.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "DevSecOps",
+      "summary": "Integrates security into deployment workflows.",
+      "exam": "Vulnerability scanning, artefact signing, approval gates and least privilege.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 23
+    },
+    {
+      "title": "All-at-once",
+      "summary": "Replaces the existing version together.",
+      "exam": "Fast release where risk and downtime are acceptable.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 24
+    },
+    {
+      "title": "Rolling",
+      "summary": "Replaces resources in batches.",
+      "exam": "Incremental deployment with reduced available capacity possible.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 24
+    },
+    {
+      "title": "Blue/green",
+      "summary": "Creates separate old and new environments.",
+      "exam": "Rapid rollback with additional infrastructure cost.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 24
+    },
+    {
+      "title": "Canary",
+      "summary": "Initially sends a small percentage of traffic to the new version.",
+      "exam": "Minimise release risk and monitor errors before promotion.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 24
+    },
+    {
+      "title": "Linear",
+      "summary": "Shifts traffic in regular increments.",
+      "exam": "Controlled, gradual traffic migration.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 24
+    },
+    {
+      "title": "Amazon CloudWatch",
+      "summary": "Monitors AWS resources and applications.",
+      "exam": "Metrics, logs, dashboards, alarms and automated actions.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Logs",
+      "summary": "Stores application and system logs.",
+      "exam": "Retention, Logs Insights, metric filters and subscriptions.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Logs Insights",
+      "summary": "Queries log data.",
+      "exam": "Troubleshooting and log analysis.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch metric filters",
+      "summary": "Converts matching log entries into metrics.",
+      "exam": "Create alarms for specific logged errors or events.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch subscriptions",
+      "summary": "Streams logs to supported destinations.",
+      "exam": "Central cross-account log processing and archival.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Container Insights",
+      "summary": "Monitors container infrastructure.",
+      "exam": "ECS/EKS CPU, memory, utilisation and container health.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Synthetics",
+      "summary": "Runs simulated user journeys.",
+      "exam": "Test website availability even when no real users visit.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch RUM",
+      "summary": "Real User Monitoring.",
+      "exam": "Measure actual browser performance and user errors.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Application Signals",
+      "summary": "Application performance monitoring.",
+      "exam": "Service health, dependencies, latency, errors and SLOs.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "AWS X-Ray",
+      "summary": "Distributed application tracing.",
+      "exam": "Find the slow or failing service in a request chain.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "AWS Distro for OpenTelemetry (ADOT)",
+      "summary": "Collects observability telemetry using open standards.",
+      "exam": "Standardised metrics and distributed tracing.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "CloudWatch Agent",
+      "summary": "Collects additional host telemetry.",
+      "exam": "Guest-level memory, disk usage and application logs.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "SLI",
+      "summary": "Service Level Indicator.",
+      "exam": "What is actually measured.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "SLO",
+      "summary": "Service Level Objective.",
+      "exam": "The desired reliability or performance target.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "SLA",
+      "summary": "Service Level Agreement.",
+      "exam": "Contractual service commitment.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "Error budget",
+      "summary": "Permitted unreliability under an SLO.",
+      "exam": "Balance release velocity and reliability.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 25
+    },
+    {
+      "title": "AWS Systems Manager (SSM)",
+      "summary": "Centrally manages infrastructure.",
+      "exam": "Secure access, commands, patching, inventory and automation.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Session Manager",
+      "summary": "Secure remote access to managed servers.",
+      "exam": "Access EC2 without opening inbound SSH ports or maintaining bastion hosts.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Run Command",
+      "summary": "Executes commands on managed nodes.",
+      "exam": "Run commands across multiple servers.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Patch Manager",
+      "summary": "Automates supported OS patching.",
+      "exam": "Patch baselines, schedules and compliance.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Automation",
+      "summary": "Executes operational runbooks.",
+      "exam": "Automated remediation, approvals and recovery tasks.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM State Manager",
+      "summary": "Maintains desired node configurations.",
+      "exam": "Prevent recurring configuration drift.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Inventory",
+      "summary": "Collects managed-node metadata.",
+      "exam": "Software and infrastructure visibility.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "SSM Maintenance Windows",
+      "summary": "Schedules operational tasks.",
+      "exam": "Controlled patching and maintenance periods.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Target tracking",
+      "summary": "Scales to maintain a metric target.",
+      "exam": "CPU utilisation or queue backlog per worker.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Scheduled scaling",
+      "summary": "Changes capacity at specified times.",
+      "exam": "Known recurring traffic peaks.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Predictive scaling",
+      "summary": "Forecasts future capacity needs.",
+      "exam": "Predictable recurring EC2 demand.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Step scaling",
+      "summary": "Adjusts capacity based on alarm thresholds.",
+      "exam": "Different capacity increases for different metric breaches.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Circuit breaker",
+      "summary": "Stops calls to a failing dependency temporarily.",
+      "exam": "Prevent cascading failures.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Bulkhead pattern",
+      "summary": "Isolates resources and failure domains.",
+      "exam": "One failing component should not bring down everything.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Exponential backoff",
+      "summary": "Increases time between retries.",
+      "exam": "Reduce pressure on overloaded services.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Jitter",
+      "summary": "Randomises retry timing.",
+      "exam": "Prevent synchronised retry storms.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Rate limiting",
+      "summary": "Restricts request volume.",
+      "exam": "Protect downstream capacity.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Self-healing",
+      "summary": "Automatically replaces failed resources.",
+      "exam": "ASG health checks, ECS replacement and automated recovery.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Automated remediation",
+      "summary": "Detects and fixes supported problems.",
+      "exam": "Config/CloudWatch to EventBridge to SSM Automation or Lambda.",
+      "category": "Infrastructure automation, deployment and monitoring",
+      "page": 26
+    },
+    {
+      "title": "Amazon Bedrock",
+      "summary": "Managed access to generative AI foundation models.",
+      "exam": "Model selection, integration, private access, IAM, inference and cost controls.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Amazon SageMaker AI",
+      "summary": "Builds and hosts ML models.",
+      "exam": "Exam focus is model inference and endpoint selection, not detailed training.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Bedrock Knowledge Bases",
+      "summary": "Retrieves information from private data sources.",
+      "exam": "RAG, document ingestion, embeddings, vector stores and metadata filtering.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Bedrock Agents",
+      "summary": "Coordinates AI model decisions and actions.",
+      "exam": "Tool integration, permissions and safe execution.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Amazon Bedrock AgentCore",
+      "summary": "Infrastructure for deploying and operating AI agents.",
+      "exam": "Runtime, Gateway, Identity, Memory and observability.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "AgentCore Runtime",
+      "summary": "Hosts AI agents.",
+      "exam": "Managed execution and scaling.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "AgentCore Gateway",
+      "summary": "Connects agents to tools and APIs.",
+      "exam": "Controlled tool access.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "AgentCore Identity",
+      "summary": "Manages agent identity and credentials.",
+      "exam": "Restrict access to authorised tools and resources.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "AgentCore Memory",
+      "summary": "Maintains agent context.",
+      "exam": "Persistent context and appropriate tenant isolation.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Bedrock Guardrails",
+      "summary": "Filters AI inputs and outputs.",
+      "exam": "Harmful content, denied topics, sensitive information and supported grounding checks.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Bedrock Evaluations",
+      "summary": "Assesses model and application outputs.",
+      "exam": "Quality, accuracy, safety and regression testing.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "RAG",
+      "summary": "Retrieval-Augmented Generation.",
+      "exam": "Retrieves external knowledge to enhance model answers without retraining.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Embeddings",
+      "summary": "Numerical representations of content.",
+      "exam": "Similarity search and retrieval.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Vector database",
+      "summary": "Stores and searches embeddings.",
+      "exam": "Supported OpenSearch, Aurora PostgreSQL pgvector and other compatible stores.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "Foundation model",
+      "summary": "Pretrained general-purpose AI model.",
+      "exam": "Select according to capability, latency, cost and governance.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "SageMaker real-time inference",
+      "summary": "Model endpoint for immediate predictions.",
+      "exam": "Low-latency synchronous workloads.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "SageMaker asynchronous inference",
+      "summary": "Queued model inference.",
+      "exam": "Larger or longer-running requests.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "SageMaker serverless inference",
+      "summary": "On-demand supported ML inference.",
+      "exam": "Intermittent traffic and reduced idle compute.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 27
+    },
+    {
+      "title": "SageMaker batch transform",
+      "summary": "Offline predictions across datasets.",
+      "exam": "Large batches that do not require immediate results.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "Bedrock cross-Region inference",
+      "summary": "Routes model requests to supported Regions.",
+      "exam": "Capacity, pricing, regional policies and data residency.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "Provisioned throughput",
+      "summary": "Committed model inference capacity.",
+      "exam": "Predictable throughput requirements where supported.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "Prompt caching",
+      "summary": "Reuses eligible repeated prompt content.",
+      "exam": "Reduce repeated processing cost and latency.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "Human-in-the-loop",
+      "summary": "A person approves sensitive AI operations.",
+      "exam": "Step Functions Standard callbacks before high-impact actions.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "AI invocation logging",
+      "summary": "Records supported AI requests and responses.",
+      "exam": "Auditability, sensitive data, encryption and retention.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    },
+    {
+      "title": "AI model monitoring",
+      "summary": "Tracks inference and output quality.",
+      "exam": "Latency, errors, throttling, tokens, drift and agent performance.",
+      "category": "Artificial intelligence and machine learning",
+      "page": 28
+    }
+  ],
+  "keywords": [
+    {
+      "clue": "Decouple applications",
+      "answer": "SQS"
+    },
+    {
+      "clue": "Fan-out to multiple subscribers",
+      "answer": "SNS"
+    },
+    {
+      "clue": "Event filtering and routing",
+      "answer": "EventBridge"
+    },
+    {
+      "clue": "Ordered message processing",
+      "answer": "SQS FIFO"
+    },
+    {
+      "clue": "Real-time replayable streams",
+      "answer": "Kinesis"
+    },
+    {
+      "clue": "Existing Kafka applications",
+      "answer": "MSK"
+    },
+    {
+      "clue": "Existing RabbitMQ or ActiveMQ",
+      "answer": "Amazon MQ"
+    },
+    {
+      "clue": "Long-running workflow",
+      "answer": "Step Functions Standard"
+    },
+    {
+      "clue": "Short, high-volume workflow",
+      "answer": "Step Functions Express"
+    },
+    {
+      "clue": "Serverless functions",
+      "answer": "Lambda"
+    },
+    {
+      "clue": "Serverless containers",
+      "answer": "Fargate"
+    },
+    {
+      "clue": "Kubernetes compatibility",
+      "answer": "EKS"
+    },
+    {
+      "clue": "Multiple connected VPCs",
+      "answer": "Transit Gateway"
+    },
+    {
+      "clue": "Overlapping CIDRs and private service access",
+      "answer": "PrivateLink or Lattice"
+    },
+    {
+      "clue": "Global network segmentation",
+      "answer": "Cloud WAN"
+    },
+    {
+      "clue": "Dedicated on-premises connectivity",
+      "answer": "Direct Connect"
+    },
+    {
+      "clue": "Encrypted network tunnel",
+      "answer": "VPN"
+    },
+    {
+      "clue": "Global static IP addresses",
+      "answer": "Global Accelerator"
+    },
+    {
+      "clue": "Global content caching",
+      "answer": "CloudFront"
+    },
+    {
+      "clue": "HTTP path-based routing",
+      "answer": "ALB"
+    },
+    {
+      "clue": "TCP/UDP load balancing",
+      "answer": "NLB"
+    },
+    {
+      "clue": "Third-party firewall appliances",
+      "answer": "GWLB"
+    },
+    {
+      "clue": "API throttling",
+      "answer": "API Gateway"
+    },
+    {
+      "clue": "Shared Linux file storage",
+      "answer": "EFS"
+    },
+    {
+      "clue": "Shared Windows file storage",
+      "answer": "FSx for Windows"
+    },
+    {
+      "clue": "High-performance computing files",
+      "answer": "FSx for Lustre"
+    },
+    {
+      "clue": "Persistent EC2 disk",
+      "answer": "EBS"
+    },
+    {
+      "clue": "Unpredictable object access",
+      "answer": "S3 Intelligent-Tiering"
+    },
+    {
+      "clue": "Long-term inexpensive archive",
+      "answer": "Glacier Deep Archive"
+    },
+    {
+      "clue": "SQL database availability",
+      "answer": "RDS Multi-AZ"
+    },
+    {
+      "clue": "SQL read performance",
+      "answer": "Read replicas"
+    },
+    {
+      "clue": "Global relational database",
+      "answer": "Aurora Global Database"
+    },
+    {
+      "clue": "Global key-value database",
+      "answer": "DynamoDB global tables"
+    },
+    {
+      "clue": "Database connection exhaustion",
+      "answer": "RDS Proxy"
+    },
+    {
+      "clue": "Fast repeated database reads",
+      "answer": "ElastiCache"
+    },
+    {
+      "clue": "Durable in-memory database",
+      "answer": "MemoryDB"
+    },
+    {
+      "clue": "Fast DynamoDB reads",
+      "answer": "DAX"
+    },
+    {
+      "clue": "SQL queries on S3",
+      "answer": "Athena"
+    },
+    {
+      "clue": "Data transformation",
+      "answer": "Glue"
+    },
+    {
+      "clue": "Fine-grained data lake permissions",
+      "answer": "Lake Formation"
+    },
+    {
+      "clue": "Employee AWS access",
+      "answer": "IAM Identity Center"
+    },
+    {
+      "clue": "Customer application login",
+      "answer": "Cognito user pools"
+    },
+    {
+      "clue": "Temporary AWS access for application users",
+      "answer": "Cognito identity pools"
+    },
+    {
+      "clue": "External server credentials",
+      "answer": "IAM Roles Anywhere"
+    },
+    {
+      "clue": "Organisation-wide permission restrictions",
+      "answer": "SCPs / RCPs"
+    },
+    {
+      "clue": "Restrict delegated IAM role creation",
+      "answer": "Permissions boundaries"
+    },
+    {
+      "clue": "Encryption key management",
+      "answer": "KMS"
+    },
+    {
+      "clue": "Dedicated hardware key management",
+      "answer": "CloudHSM"
+    },
+    {
+      "clue": "Automatic credential rotation",
+      "answer": "Secrets Manager"
+    },
+    {
+      "clue": "HTTPS certificates",
+      "answer": "ACM"
+    },
+    {
+      "clue": "SQL injection protection",
+      "answer": "WAF"
+    },
+    {
+      "clue": "DDoS protection",
+      "answer": "Shield"
+    },
+    {
+      "clue": "Suspicious activity",
+      "answer": "GuardDuty"
+    },
+    {
+      "clue": "Software vulnerabilities",
+      "answer": "Inspector"
+    },
+    {
+      "clue": "API audit history",
+      "answer": "CloudTrail"
+    },
+    {
+      "clue": "Resource configuration history",
+      "answer": "Config"
+    },
+    {
+      "clue": "Centralised security findings",
+      "answer": "Security Hub"
+    },
+    {
+      "clue": "Central security log data lake",
+      "answer": "Security Lake"
+    },
+    {
+      "clue": "AWS compliance reports",
+      "answer": "Artifact"
+    },
+    {
+      "clue": "Create governed AWS accounts",
+      "answer": "Control Tower"
+    },
+    {
+      "clue": "Share resources across accounts",
+      "answer": "RAM"
+    },
+    {
+      "clue": "Deploy infrastructure across accounts",
+      "answer": "StackSets"
+    },
+    {
+      "clue": "Predictable compute spending",
+      "answer": "Savings Plans / RIs"
+    },
+    {
+      "clue": "Interruptible compute",
+      "answer": "Spot"
+    },
+    {
+      "clue": "Rightsizing",
+      "answer": "Compute Optimizer"
+    },
+    {
+      "clue": "Unexpected spending increase",
+      "answer": "Cost Anomaly Detection"
+    },
+    {
+      "clue": "Budget thresholds",
+      "answer": "AWS Budgets"
+    },
+    {
+      "clue": "Detailed billing reports",
+      "answer": "CUR"
+    },
+    {
+      "clue": "Server migration",
+      "answer": "Transform MGN"
+    },
+    {
+      "clue": "Database migration",
+      "answer": "DMS"
+    },
+    {
+      "clue": "Schema conversion",
+      "answer": "SCT"
+    },
+    {
+      "clue": "File migration",
+      "answer": "DataSync"
+    },
+    {
+      "clue": "Continuous server disaster recovery",
+      "answer": "Elastic Disaster Recovery"
+    },
+    {
+      "clue": "Immutable backups",
+      "answer": "Backup Vault Lock"
+    },
+    {
+      "clue": "Application resilience assessment",
+      "answer": "Resilience Hub"
+    },
+    {
+      "clue": "Controlled failure experiments",
+      "answer": "Fault Injection Service"
+    },
+    {
+      "clue": "Infrastructure templates",
+      "answer": "CloudFormation"
+    },
+    {
+      "clue": "Deployment pipeline orchestration",
+      "answer": "CodePipeline"
+    },
+    {
+      "clue": "Build and test",
+      "answer": "CodeBuild"
+    },
+    {
+      "clue": "Application release",
+      "answer": "CodeDeploy"
+    },
+    {
+      "clue": "Secure server access without SSH ports",
+      "answer": "SSM Session Manager"
+    },
+    {
+      "clue": "Automated patching",
+      "answer": "SSM Patch Manager"
+    },
+    {
+      "clue": "Metrics and alarms",
+      "answer": "CloudWatch"
+    },
+    {
+      "clue": "Distributed tracing",
+      "answer": "X-Ray"
+    },
+    {
+      "clue": "Simulated website users",
+      "answer": "CloudWatch Synthetics"
+    },
+    {
+      "clue": "Real browser performance",
+      "answer": "CloudWatch RUM"
+    },
+    {
+      "clue": "Generative AI foundation models",
+      "answer": "Bedrock"
+    },
+    {
+      "clue": "Custom ML inference",
+      "answer": "SageMaker AI"
+    },
+    {
+      "clue": "AI answers using company documents",
+      "answer": "Bedrock Knowledge Bases"
+    },
+    {
+      "clue": "AI agent infrastructure",
+      "answer": "AgentCore"
+    },
+    {
+      "clue": "AI content filtering",
+      "answer": "Bedrock Guardrails"
+    },
+    {
+      "clue": "AI output quality assessment",
+      "answer": "Bedrock Evaluations"
+    },
+    {
+      "clue": "LEAST operational overhead",
+      "answer": "Managed or serverless services where suitable."
+    },
+    {
+      "clue": "MOST cost-effective",
+      "answer": "Lowest cost while still satisfying all requirements."
+    },
+    {
+      "clue": "MINIMUM application changes",
+      "answer": "Preserve compatibility, protocols and existing application behaviour."
+    },
+    {
+      "clue": "MOST secure",
+      "answer": "Least privilege, encryption, isolation and appropriate security controls."
+    },
+    {
+      "clue": "HIGH availability",
+      "answer": "Redundancy, multiple AZs and automated recovery."
+    },
+    {
+      "clue": "MINIMAL downtime",
+      "answer": "Replication, CDC, traffic shifting and controlled cutover."
+    },
+    {
+      "clue": "NO public internet",
+      "answer": "Private endpoints and suitable private networking."
+    },
+    {
+      "clue": "CENTRALISED management",
+      "answer": "Organizations, Control Tower, StackSets and delegated administration."
+    },
+    {
+      "clue": "AUTOMATIC remediation",
+      "answer": "EventBridge, Config, CloudWatch and Systems Manager."
+    }
+  ],
+  "skills": [
+    {
+      "id": "1.1.1",
+      "text": "Design event-driven architectures that use appropriate messaging patterns such as idempotency, ordering, and delivery guarantees (for example, by using Amazon EventBridge, Amazon SQS FIFO queues and standard queues, Amazon SNS, Amazon Kinesis with partition keys)."
+    },
+    {
+      "id": "1.1.2",
+      "text": "Design stateless applications that use externalized state management (for example, by using Amazon DynamoDB, Amazon S3, Amazon ElastiCache)."
+    },
+    {
+      "id": "1.1.3",
+      "text": "Design serverless data processing and analysis pipelines (for example, by using Amazon Kinesis Data Streams, AWS Glue, Amazon Athena, AWS Lambda)."
+    },
+    {
+      "id": "1.1.4",
+      "text": "Design multi-step workflows that have durable execution patterns (for example, by using AWS Step Functions, durable Lambda functions)."
+    },
+    {
+      "id": "1.1.5",
+      "text": "Implement cross-account and cross-Region event routing patterns that use event buses and event forwarding."
+    },
+    {
+      "id": "1.1.6",
+      "text": "Design container orchestration for microservices by using managed services (for example, Amazon EKS, Amazon ECS, AWS Fargate)."
+    },
+    {
+      "id": "1.1.7",
+      "text": "Design service mesh architectures that facilitate microservice communication and observability (for example, by using Amazon VPC Lattice, Amazon ECS Service Connect)."
+    },
+    {
+      "id": "1.1.8",
+      "text": "Manage container images by configuring security scans and lifecycle policies (for example, by using Amazon ECR)."
+    },
+    {
+      "id": "1.1.9",
+      "text": "Design auto scaling patterns for serverless and containerized workloads (for example, by using Lambda concurrency, Horizontal Pod Autoscaler, Cluster Autoscaler, Amazon ECS service auto scaling, AWS Application Auto Scaling)."
+    },
+    {
+      "id": "1.1.10",
+      "text": "Design ingress patterns and optimize resources for specific usage patterns (for example, Application Load Balancer, Network Load Balancer, AWS Load Balancer Controller, Amazon API Gateway)."
+    },
+    {
+      "id": "1.1.11",
+      "text": "Design edge architectures to meet latency requirements (for example, by using Amazon CloudFront Functions, Lambda@Edge)."
+    },
+    {
+      "id": "1.1.12",
+      "text": "Design architectures that support real-time data processing by using WebSocket and publish-subscribe patterns (for example, by using API Gateway WebSocket APIs)."
+    },
+    {
+      "id": "1.1.13",
+      "text": "Design multi-tenant architectures that use tenant isolation patterns (for example, siloed or pooled resources, Amazon Cognito tenant context, row-level security, tenant-specific encryption)."
+    },
+    {
+      "id": "1.2.1",
+      "text": "Design generative AI integrations for applications, including for multi-account deployment patterns (for example, by using Amazon Bedrock)."
+    },
+    {
+      "id": "1.2.2",
+      "text": "Design AI agent architectures that integrate with tools (for example, by using Amazon Bedrock AgentCore, Amazon Bedrock Knowledge Bases)."
+    },
+    {
+      "id": "1.2.3",
+      "text": "Design ML inference architectures (for example, Amazon SageMaker AI endpoints)."
+    },
+    {
+      "id": "1.2.4",
+      "text": "Design RAG architectures, including ingestion and retrieval strategies (for example, Amazon Bedrock knowledge bases that use vector stores)."
+    },
+    {
+      "id": "1.3.1",
+      "text": "Design hybrid connectivity that provides redundancy and failover capabilities (for example, by using AWS Direct Connect, AWS VPN, AWS Transit Gateway)."
+    },
+    {
+      "id": "1.3.2",
+      "text": "Design data synchronization strategies for hybrid workloads (for example, by using AWS DataSync, AWS Storage Gateway, AWS Transfer Family)."
+    },
+    {
+      "id": "1.3.3",
+      "text": "Design integration patterns to modernize legacy systems by using data transformations (for example, by using API Gateway, Lambda, Amazon MQ)."
+    },
+    {
+      "id": "1.3.4",
+      "text": "Design DNS solutions for hybrid environments (for example, by using Amazon Route 53 Resolver endpoints, Route 53 private hosted zones, split-horizon DNS, conditional forwarding)."
+    },
+    {
+      "id": "1.3.5",
+      "text": "Design hybrid compute patterns (for example, by using Amazon EKS Anywhere, Amazon ECS Anywhere, AWS Outposts, AWS Local Zones)."
+    },
+    {
+      "id": "1.4.1",
+      "text": "Design multi-VPC architectures that provide hybrid and multi-account connectivity (for example, VPC peering, AWS PrivateLink)."
+    },
+    {
+      "id": "1.4.2",
+      "text": "Design VPC architectures by using subnet strategies, IP address management, and network segmentation (for example, by using Amazon VPC IP Address Manager [IPAM], public and private subnets)."
+    },
+    {
+      "id": "1.4.3",
+      "text": "Design network security architectures that include traffic inspection, traffic filtering, and application layer protection (for example, by using AWS Network Firewall, AWS WAF, Gateway Load Balancers, security groups, network ACLs, VPC Flow Logs)."
+    },
+    {
+      "id": "1.4.4",
+      "text": "Design IPv6 adoption and dual-stack migration strategies."
+    },
+    {
+      "id": "1.4.5",
+      "text": "Design global traffic routing strategies for multi-Region applications (for example, by using Route 53 routing policies, AWS Global Accelerator)."
+    },
+    {
+      "id": "1.5.1",
+      "text": "Design data lake and lakehouse architectures (for example, by using Amazon S3, AWS Lake Formation, Amazon Redshift Spectrum, Apache Iceberg)."
+    },
+    {
+      "id": "1.5.2",
+      "text": "Design real-time and batch analytics pipelines (for example, by using Amazon EMR, Amazon Redshift, Amazon Managed Streaming for Apache Kafka [Amazon MSK], Amazon AppFlow)."
+    },
+    {
+      "id": "1.5.3",
+      "text": "Select appropriate database services based on workload requirements such as access patterns, consistency needs, and scalability (for example, Amazon RDS, Amazon Aurora, Amazon DynamoDB, Amazon Redshift)."
+    },
+    {
+      "id": "1.5.4",
+      "text": "Design database scaling solutions to provide high availability (for example, by using read replicas, Amazon Aurora Global Database, Amazon DynamoDB global tables, Amazon RDS Multi-AZ deployments)."
+    },
+    {
+      "id": "1.5.5",
+      "text": "Design storage architectures based on access patterns and performance requirements (for example, by using Amazon S3, Amazon EBS, Amazon EFS, Amazon FSx)."
+    },
+    {
+      "id": "1.5.6",
+      "text": "Design data caching strategies to optimize performance (for example, by using ElastiCache, DynamoDB Accelerator [DAX])."
+    },
+    {
+      "id": "1.5.7",
+      "text": "Design data cataloging and cross-account data sharing patterns (for example, AWS Glue Data Catalog, Lake Formation, AWS Clean Rooms)."
+    },
+    {
+      "id": "2.1.1",
+      "text": "Implement identity federation by using standard protocols (for example, AWS IAM Identity Center, SAML 2.0, OpenID Connect, System for Cross-domain Identity Management [SCIM])."
+    },
+    {
+      "id": "2.1.2",
+      "text": "Design application authentication and authorization solutions (for example, by using Amazon Cognito user pools, identity pools, OAuth 2.0, Amazon EKS Pod Identity)."
+    },
+    {
+      "id": "2.1.3",
+      "text": "Design least-privilege access controls such as cross-account access and temporary credentials (for example, by using IAM roles, IAM policies, permissions boundaries, external IDs, session policies, attribute-based access control [ABAC])."
+    },
+    {
+      "id": "2.1.4",
+      "text": "Design data perimeter controls and external access validation solutions (for example, by using AWS Identity and Access Management Access Analyzer, VPC endpoint policies, AWS Verified Access)."
+    },
+    {
+      "id": "2.1.5",
+      "text": "Design workload identities for hybrid and multi-cloud environments (for example, by using IAM Roles Anywhere)."
+    },
+    {
+      "id": "2.2.1",
+      "text": "Implement encryption at rest by using customer managed keys and automatic key rotation (for example, by using AWS KMS)."
+    },
+    {
+      "id": "2.2.2",
+      "text": "Implement encryption in transit by using certificate management (for example, TLS 1.3, AWS Certificate Manager [ACM], AWS Private CA)."
+    },
+    {
+      "id": "2.2.3",
+      "text": "Implement dedicated hardware security modules to comply with regulations (for example, AWS CloudHSM)."
+    },
+    {
+      "id": "2.2.4",
+      "text": "Design post-quantum cryptography strategies (for example, by using AWS KMS with Module-Lattice Digital Signature Algorithm [ML-DSA], Module-Lattice-Based Key-Encapsulation Mechanism [ML-KEM])."
+    },
+    {
+      "id": "2.3.1",
+      "text": "Design organizational structures that include features such as guardrails, landing zones, and automated account provisioning (for example, by using AWS Organizations, OUs, AWS Control Tower, AWS Control Tower Account Factory)."
+    },
+    {
+      "id": "2.3.2",
+      "text": "Implement centralized logging and configuration management solutions, including solutions for AI model invocations and responses (for example, by using AWS CloudTrail organization trails, AWS Config aggregation, AWS GuardDuty, Amazon Security Lake, AWS Security Hub, Amazon CloudWatch Logs)."
+    },
+    {
+      "id": "2.3.3",
+      "text": "Configure cross-account resource sharing (for example, AWS Resource Access Manager [AWS RAM], AWS Transit Gateway)."
+    },
+    {
+      "id": "2.3.4",
+      "text": "Design policy enforcement by using SCPs and RCPs."
+    },
+    {
+      "id": "2.3.5",
+      "text": "Implement automated compliance monitoring (for example, by using AWS Config rules, AWS Security Hub CSPM)."
+    },
+    {
+      "id": "2.3.6",
+      "text": "Configure automated vulnerability scanning and patch management (for example, by using Amazon Inspector, AWS Systems Manager Patch Manager)."
+    },
+    {
+      "id": "2.4.1",
+      "text": "Design architectures to meet data protection requirements (for example, by implementing encryption, access controls, audit logging)."
+    },
+    {
+      "id": "2.4.2",
+      "text": "Design solutions to meet regulatory requirements such as data sovereignty controls."
+    },
+    {
+      "id": "2.4.3",
+      "text": "Implement audit trail management for regulated workloads, including for AI services."
+    },
+    {
+      "id": "2.4.4",
+      "text": "Design data residency controls such as AWS Region-specific deployments and transfer restrictions."
+    },
+    {
+      "id": "2.4.5",
+      "text": "Implement compliance evidence collection and reporting solutions (for example, by using AWS Artifact)."
+    },
+    {
+      "id": "2.4.6",
+      "text": "Implement risk assessment solutions for cloud architectures such as threat modeling and mitigation strategies."
+    },
+    {
+      "id": "2.5.1",
+      "text": "Implement content filtering and compliance controls for generative AI services (for example, by using Amazon Bedrock Guardrails)."
+    },
+    {
+      "id": "2.5.2",
+      "text": "Implement access controls for generative and agentic AI applications (for example, by using Amazon Bedrock AgentCore Identity)."
+    },
+    {
+      "id": "2.5.3",
+      "text": "Design human oversight workflows that include approval mechanisms for AI operations (for example, by using AWS Step Functions)."
+    },
+    {
+      "id": "3.1.1",
+      "text": "Select appropriate purchase options based on usage patterns, including commitment- based and capacity-based options (for example, provisioned capacity, Reserved Instances, AWS Savings Plans, Spot Instances, On-Demand Instances)."
+    },
+    {
+      "id": "3.1.2",
+      "text": "Design cost-optimized architectures to meet workload requirements (for example, by using Graviton-based instances, AWS Step Functions Standard Workflows or Express Workflows, AWS Lambda functions)."
+    },
+    {
+      "id": "3.1.3",
+      "text": "Implement rightsizing and scaling strategies based on performance metrics (for example, by using AWS Compute Optimizer, scheduled scaling, target tracking policies, AWS Fargate Spot)."
+    },
+    {
+      "id": "3.1.4",
+      "text": "Optimize costs for AI/ML workloads by selecting the appropriate service tier, implementing batching strategies, and designing caching patterns (for example, by using Amazon Bedrock, Amazon SageMaker AI)."
+    },
+    {
+      "id": "3.2.1",
+      "text": "Design content delivery architectures, origin selection strategies, caching strategies, and failover patterns (for example, by using Amazon CloudFront, Amazon CloudFront Origin Shield)."
+    },
+    {
+      "id": "3.2.2",
+      "text": "Optimize data transfer costs by using strategies such as private connectivity, Regional traffic patterns, and inter-Availability Zone/inter-Region strategies (for example, by using VPC endpoints, NAT gateways, Availability Zone-aware architectures)."
+    },
+    {
+      "id": "3.2.3",
+      "text": "Configure cost-aware, multi-Region data replication (for example, by using Amazon S3 Cross-Region Replication, Amazon DynamoDB global tables)."
+    },
+    {
+      "id": "3.2.4",
+      "text": "Design cost-effective network architectures (for example, by using AWS Transit Gateway data processing charges, AWS PrivateLink pricing models)."
+    },
+    {
+      "id": "3.2.5",
+      "text": "Optimize data transfer costs for AI/ML workloads by using strategies such as cross- Region inference routing."
+    },
+    {
+      "id": "3.3.1",
+      "text": "Design tagging strategies for cost allocation (for example, by using tags for business units, projects, and environments)."
+    },
+    {
+      "id": "3.3.2",
+      "text": "Configure cost reporting and analytics solutions that use detailed billing data (for example, by using AWS Cost Explorer, AWS Cost and Usage Reports)."
+    },
+    {
+      "id": "3.3.3",
+      "text": "Implement policy-based tagging enforcement for cost allocation (for example, by using SCPs, AWS Config rules, tag policies)."
+    },
+    {
+      "id": "3.3.4",
+      "text": "Implement chargeback and showback capabilities for cost allocation (for example, by using cost categories, split cost allocation, token usage monitoring for Amazon Bedrock)."
+    },
+    {
+      "id": "3.3.5",
+      "text": "Configure cost monitoring and alerting solutions that include budget thresholds and anomaly detection (for example, by using AWS Budgets, AWS Cost Anomaly Detection)."
+    },
+    {
+      "id": "3.4.1",
+      "text": "Implement intelligent storage tiering and lifecycle policies (for example, by using Amazon S3 Intelligent-Tiering, S3 Lifecycle policies, S3 Glacier storage classes, Amazon EFS lifecycle policies)."
+    },
+    {
+      "id": "3.4.2",
+      "text": "Optimize block storage costs by selecting appropriate volume types and provisioning appropriate input/output operations per second (IOPS) (for example, Amazon EBS gp3 volumes, EBS gp2 volumes, Provisioned IOPS)."
+    },
+    {
+      "id": "3.4.3",
+      "text": "Optimize database costs by selecting appropriate capacity modes and reserved capacity (for example, DynamoDB capacity modes, Amazon RDS reserved DB instances, Amazon Aurora serverless, Aurora I/O-Optimized, Database Savings Plans)."
+    },
+    {
+      "id": "3.4.4",
+      "text": "Implement backup and disaster recovery mechanisms that use cost-optimized retention policies (for example, by using AWS Backup, Amazon Data Lifecycle Manager)."
+    },
+    {
+      "id": "3.4.5",
+      "text": "Design cost-effective observability solutions that include features such as log filtering, metric aggregation, and retention optimization."
+    },
+    {
+      "id": "4.1.1",
+      "text": "Design discovery and portfolio assessment solutions to map dependencies and plan migration waves."
+    },
+    {
+      "id": "4.1.2",
+      "text": "Implement rehosting strategies (for example, by using AWS Transform MGN [previously known as AWS Application Migration Service], AWS Transform)."
+    },
+    {
+      "id": "4.1.3",
+      "text": "Design database and data migration strategies (for example, by using AWS Database Migration Service, AWS DataSync)."
+    },
+    {
+      "id": "4.1.4",
+      "text": "Design replatforming strategies that use managed services to reduce operational overhead (for example, Amazon RDS, Amazon Aurora, Amazon ECS, AWS Lambda)."
+    },
+    {
+      "id": "4.1.5",
+      "text": "Implement refactor strategies such as microservices decomposition, serverless adoption, and incremental modernization patterns (for example, strangler fig pattern)."
+    },
+    {
+      "id": "4.1.6",
+      "text": "Modernize legacy workloads, including mainframes, applications, and databases."
+    },
+    {
+      "id": "4.2.1",
+      "text": "Design disaster recovery solutions to meet business requirements (for example, RTO, RPO, costs)."
+    },
+    {
+      "id": "4.2.2",
+      "text": "Configure continuous replication to recover quickly from incidents (for example, by using AWS Elastic Disaster Recovery)."
+    },
+    {
+      "id": "4.2.3",
+      "text": "Establish disaster recovery assessment and recovery procedures (for example, by using AWS Resilience Hub, AWS Systems Manager runbooks)."
+    },
+    {
+      "id": "4.2.4",
+      "text": "Implement multi-Region disaster recovery solutions that include features such as data replication and failover (for example, by using Amazon Route 53 health checks, AWS Global Accelerator, Amazon Application Recovery Controller)."
+    },
+    {
+      "id": "4.2.5",
+      "text": "Establish disaster recovery testing and validation procedures (for example, by using AWS Resilience Hub)."
+    },
+    {
+      "id": "4.2.6",
+      "text": "Implement multi-cluster container strategies to provide high availability and disaster recovery (for example, by using Amazon EKS, Amazon ECS)."
+    },
+    {
+      "id": "4.3.1",
+      "text": "Configure centralized backup governance and cross-account backup policies (for example, by using AWS Backup)."
+    },
+    {
+      "id": "4.3.2",
+      "text": "Design failover tests and measure recovery times (for example, by using AWS Fault Injection Service, Amazon Route 53 health checks)."
+    },
+    {
+      "id": "4.3.3",
+      "text": "Design technically resilient architectures that have features such as redundancy, fault tolerance, and self-healing capabilities."
+    },
+    {
+      "id": "4.3.4",
+      "text": "Protect data against ransomware and accidental deletion (for example, by using Amazon S3 Object Lock, Amazon EBS snapshot lock, AWS Backup Vault Lock)."
+    },
+    {
+      "id": "4.3.5",
+      "text": "Implement chaos engineering with controlled failure scenarios (for example, by using AWS Fault Injection Service experiment templates, steady-state hypotheses)."
+    },
+    {
+      "id": "5.1.1",
+      "text": "Implement infrastructure as code by using declarative and imperative approaches (for example, AWS CloudFormation, AWS CDK)."
+    },
+    {
+      "id": "5.1.2",
+      "text": "Design policy as code to perform proactive validation, enforcement, and drift remediation (for example, by using AWS CloudFormation Hooks, AWS CDK aspects, AWS Config rules, SCPs)."
+    },
+    {
+      "id": "5.1.3",
+      "text": "Manage secrets in infrastructure code (for example, by using AWS Secrets Manager, AWS Systems Manager Parameter Store)."
+    },
+    {
+      "id": "5.1.4",
+      "text": "Design multi-account and multi-Region infrastructure deployments (for example, by using CloudFormation StackSets)."
+    },
+    {
+      "id": "5.2.1",
+      "text": "Design CI/CD solutions to orchestrate automated build and deployment pipelines (for example, by using AWS CodePipeline, AWS CodeBuild, AWS CodeDeploy, AWS CodeCommit)."
+    },
+    {
+      "id": "5.2.2",
+      "text": "Implement security scanning in pipelines to assess vulnerabilities and sign artifacts (for example, by using Amazon Inspector, Amazon ECR image scanning)."
+    },
+    {
+      "id": "5.2.3",
+      "text": "Configure multi-account and multi-Region deployment pipelines that include features such as role delegation and artifact promotion (for example, by using CodePipeline cross-account deployments)."
+    },
+    {
+      "id": "5.2.4",
+      "text": "Evaluate AI/ML applications and validate outputs (for example, by using Amazon Bedrock Evaluations)."
+    },
+    {
+      "id": "5.2.5",
+      "text": "Implement deployment strategies that provide rollback capabilities (for example, blue/green, canary, rolling deployments)."
+    },
+    {
+      "id": "5.3.1",
+      "text": "Implement observability by collecting metrics, logs, and distributed tracing by using standardized instrumentation (for example, by using Amazon CloudWatch, AWS X-Ray, AWS Distro for OpenTelemetry)."
+    },
+    {
+      "id": "5.3.2",
+      "text": "Implement monitoring for containerized applications (for example, by using Amazon ECS, Amazon EKS with Container Insights)."
+    },
+    {
+      "id": "5.3.3",
+      "text": "Implement multi-account log aggregation with cross-account subscriptions and centralized archives (for example, by using Amazon CloudWatch Logs subscriptions, Amazon S3 archival storage tiers)."
+    },
+    {
+      "id": "5.3.4",
+      "text": "Configure alerting solutions (for example, by using CloudWatch alarms, Amazon SNS, AWS Systems Manager)."
+    },
+    {
+      "id": "5.3.5",
+      "text": "Monitor metrics for AI/ML workloads, including model performance, AI agent performance, inference latency, and model drift."
+    },
+    {
+      "id": "5.3.6",
+      "text": "Design monitoring solutions for the user experience by using strategies such as synthetic transactions and real user monitoring (for example, by using Amazon CloudWatch Synthetics, Amazon CloudWatch RUM)."
+    },
+    {
+      "id": "5.3.7",
+      "text": "Design service-level objectives (SLOs) that have measurable indicators and alerts (for example, by using CloudWatch, CloudWatch Application Signals)."
+    },
+    {
+      "id": "5.4.1",
+      "text": "Implement health monitoring, capacity planning, and operational responses (for example, by using CloudWatch alarms, Amazon EventBridge, AWS Systems Manager, Service Quotas)."
+    },
+    {
+      "id": "5.4.2",
+      "text": "Configure controlled remediation solutions that have safety constraints (for example, circuit breakers, rate limits, bulkhead patterns, retry patterns with exponential backoff)."
+    },
+    {
+      "id": "5.4.3",
+      "text": "Configure auto scaling policies that are based on metrics and scheduled scaling policies (for example, target tracking scaling, predictive scaling for Auto Scaling groups)."
+    },
+    {
+      "id": "5.4.4",
+      "text": "Design automated failure recovery solutions that use health checks and replacement strategies (for example, by using Auto Scaling health checks, Amazon ECS task replacement, AWS Lambda retry policies)."
+    },
+    {
+      "id": "5.4.5",
+      "text": "Configure automated runbooks and incident response procedures for operational tasks such as patching, remediation, and scaling."
+    }
+  ],
+  "services": [
+    {
+      "name": "Amazon AppFlow",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon Athena",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon EMR",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon Kinesis Data Streams",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon Managed Streaming for Apache Kafka (Amazon MSK)",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon OpenSearch Service",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon QuickSight",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon Redshift",
+      "category": "Analytics"
+    },
+    {
+      "name": "AWS Clean Rooms",
+      "category": "Analytics"
+    },
+    {
+      "name": "AWS Glue",
+      "category": "Analytics"
+    },
+    {
+      "name": "AWS Lake Formation",
+      "category": "Analytics"
+    },
+    {
+      "name": "Amazon EventBridge",
+      "category": "Application Integration"
+    },
+    {
+      "name": "Amazon MQ",
+      "category": "Application Integration"
+    },
+    {
+      "name": "Amazon SNS",
+      "category": "Application Integration"
+    },
+    {
+      "name": "Amazon SQS",
+      "category": "Application Integration"
+    },
+    {
+      "name": "AWS Step Functions",
+      "category": "Application Integration"
+    },
+    {
+      "name": "AWS Budgets",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "AWS Cost and Usage Report",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "AWS Cost Categories",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "AWS Cost Explorer",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "Reserved Instances",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "Savings Plans",
+      "category": "Cloud Financial Management"
+    },
+    {
+      "name": "Amazon EC2",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Application Auto Scaling",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Elastic Beanstalk",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Fargate",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Lambda",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Local Zones",
+      "category": "Compute"
+    },
+    {
+      "name": "AWS Outposts",
+      "category": "Compute"
+    },
+    {
+      "name": "Amazon ECR",
+      "category": "Containers"
+    },
+    {
+      "name": "Amazon ECS",
+      "category": "Containers"
+    },
+    {
+      "name": "Amazon EKS",
+      "category": "Containers"
+    },
+    {
+      "name": "Amazon Aurora",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon DocumentDB",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon DynamoDB",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon ElastiCache",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon Keyspaces",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon MemoryDB",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon Neptune",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon RDS",
+      "category": "Database"
+    },
+    {
+      "name": "Amazon Timestream",
+      "category": "Database"
+    },
+    {
+      "name": "AWS CDK",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS CloudFormation",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS CodeBuild",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS CodeCommit",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS CodeDeploy",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS CodePipeline",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS Distro for OpenTelemetry",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "AWS X-Ray",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "Amazon Bedrock",
+      "category": "Machine Learning and Artificial Intelligence"
+    },
+    {
+      "name": "Amazon SageMaker AI",
+      "category": "Machine Learning and Artificial Intelligence"
+    },
+    {
+      "name": "Amazon CloudWatch",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS CloudTrail",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Compute Optimizer",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Config",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Control Tower",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Organizations",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Resilience Hub",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Resource Access Manager (AWS RAM)",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "Service Quotas",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Systems Manager",
+      "category": "Management and Governance"
+    },
+    {
+      "name": "AWS Transform MGN (previously known as AWS Application Migration Service)",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS Data Transfer Terminal",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS DMS",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS DataSync",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS SCT",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS Storage Gateway",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS Transfer Family",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "AWS Transform",
+      "category": "Migration and Transfer"
+    },
+    {
+      "name": "Amazon API Gateway",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Amazon CloudFront",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Amazon Route 53",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Amazon VPC",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Amazon VPC Lattice",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS Cloud WAN",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS Direct Connect",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS Global Accelerator",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS Network Firewall",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS PrivateLink",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS Transit Gateway",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "AWS VPN",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Elastic Load Balancing (ELB)",
+      "category": "Networking and Content Delivery"
+    },
+    {
+      "name": "Amazon Cognito",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "Amazon GuardDuty",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "Amazon Inspector",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "Amazon Security Lake",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "Amazon Verified Permissions",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Certificate Manager (ACM)",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS CloudHSM",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Directory Service",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "IAM",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS KMS",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Secrets Manager",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Security Hub",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Shield",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS Verified Access",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "AWS WAF",
+      "category": "Security, Identity, and Compliance"
+    },
+    {
+      "name": "Amazon Data Lifecycle Manager",
+      "category": "Storage"
+    },
+    {
+      "name": "Amazon EBS",
+      "category": "Storage"
+    },
+    {
+      "name": "Amazon EFS",
+      "category": "Storage"
+    },
+    {
+      "name": "Amazon FSx",
+      "category": "Storage"
+    },
+    {
+      "name": "Amazon S3",
+      "category": "Storage"
+    },
+    {
+      "name": "AWS Backup",
+      "category": "Storage"
+    },
+    {
+      "name": "AWS Elastic Disaster Recovery",
+      "category": "Storage"
+    },
+    {
+      "name": "AWS Fault Injection Service",
+      "category": "Testing and Resilience"
+    }
+  ]
+}

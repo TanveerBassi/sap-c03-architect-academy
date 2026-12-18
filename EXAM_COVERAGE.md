@@ -1,0 +1,229 @@
+# SAP-C03 coverage
+
+Each extracted skill is mapped to a written decision note in src/skill-notes.psv. This is instructional coverage, not a guarantee of exam readiness or exhaustive factual verification.
+
+## Skills
+
+- 1.1.1 — decision note available
+- 1.1.2 — decision note available
+- 1.1.3 — decision note available
+- 1.1.4 — decision note available
+- 1.1.5 — decision note available
+- 1.1.6 — decision note available
+- 1.1.7 — decision note available
+- 1.1.8 — decision note available
+- 1.1.9 — decision note available
+- 1.1.10 — decision note available
+- 1.1.11 — decision note available
+- 1.1.12 — decision note available
+- 1.1.13 — decision note available
+- 1.2.1 — decision note available
+- 1.2.2 — decision note available
+- 1.2.3 — decision note available
+- 1.2.4 — decision note available
+- 1.3.1 — decision note available
+- 1.3.2 — decision note available
+- 1.3.3 — decision note available
+- 1.3.4 — decision note available
+- 1.3.5 — decision note available
+- 1.4.1 — decision note available
+- 1.4.2 — decision note available
+- 1.4.3 — decision note available
+- 1.4.4 — decision note available
+- 1.4.5 — decision note available
+- 1.5.1 — decision note available
+- 1.5.2 — decision note available
+- 1.5.3 — decision note available
+- 1.5.4 — decision note available
+- 1.5.5 — decision note available
+- 1.5.6 — decision note available
+- 1.5.7 — decision note available
+- 2.1.1 — decision note available
+- 2.1.2 — decision note available
+- 2.1.3 — decision note available
+- 2.1.4 — decision note available
+- 2.1.5 — decision note available
+- 2.2.1 — decision note available
+- 2.2.2 — decision note available
+- 2.2.3 — decision note available
+- 2.2.4 — decision note available
+- 2.3.1 — decision note available
+- 2.3.2 — decision note available
+- 2.3.3 — decision note available
+- 2.3.4 — decision note available
+- 2.3.5 — decision note available
+- 2.3.6 — decision note available
+- 2.4.1 — decision note available
+- 2.4.2 — decision note available
+- 2.4.3 — decision note available
+- 2.4.4 — decision note available
+- 2.4.5 — decision note available
+- 2.4.6 — decision note available
+- 2.5.1 — decision note available
+- 2.5.2 — decision note available
+- 2.5.3 — decision note available
+- 3.1.1 — decision note available
+- 3.1.2 — decision note available
+- 3.1.3 — decision note available
+- 3.1.4 — decision note available
+- 3.2.1 — decision note available
+- 3.2.2 — decision note available
+- 3.2.3 — decision note available
+- 3.2.4 — decision note available
+- 3.2.5 — decision note available
+- 3.3.1 — decision note available
+- 3.3.2 — decision note available
+- 3.3.3 — decision note available
+- 3.3.4 — decision note available
+- 3.3.5 — decision note available
+- 3.4.1 — decision note available
+- 3.4.2 — decision note available
+- 3.4.3 — decision note available
+- 3.4.4 — decision note available
+- 3.4.5 — decision note available
+- 4.1.1 — decision note available
+- 4.1.2 — decision note available
+- 4.1.3 — decision note available
+- 4.1.4 — decision note available
+- 4.1.5 — decision note available
+- 4.1.6 — decision note available
+- 4.2.1 — decision note available
+- 4.2.2 — decision note available
+- 4.2.3 — decision note available
+- 4.2.4 — decision note available
+- 4.2.5 — decision note available
+- 4.2.6 — decision note available
+- 4.3.1 — decision note available
+- 4.3.2 — decision note available
+- 4.3.3 — decision note available
+- 4.3.4 — decision note available
+- 4.3.5 — decision note available
+- 5.1.1 — decision note available
+- 5.1.2 — decision note available
+- 5.1.3 — decision note available
+- 5.1.4 — decision note available
+- 5.2.1 — decision note available
+- 5.2.2 — decision note available
+- 5.2.3 — decision note available
+- 5.2.4 — decision note available
+- 5.2.5 — decision note available
+- 5.3.1 — decision note available
+- 5.3.2 — decision note available
+- 5.3.3 — decision note available
+- 5.3.4 — decision note available
+- 5.3.5 — decision note available
+- 5.3.6 — decision note available
+- 5.3.7 — decision note available
+- 5.4.1 — decision note available
+- 5.4.2 — decision note available
+- 5.4.3 — decision note available
+- 5.4.4 — decision note available
+- 5.4.5 — decision note available
+
+## Service entries
+
+- Amazon AppFlow — service lesson available (Analytics)
+- Amazon Athena — service lesson available (Analytics)
+- Amazon EMR — service lesson available (Analytics)
+- Amazon Kinesis Data Streams — service lesson available (Analytics)
+- Amazon Managed Streaming for Apache Kafka (Amazon MSK) — service lesson available (Analytics)
+- Amazon OpenSearch Service — service lesson available (Analytics)
+- Amazon QuickSight — service lesson available (Analytics)
+- Amazon Redshift — service lesson available (Analytics)
+- AWS Clean Rooms — service lesson available (Analytics)
+- AWS Glue — service lesson available (Analytics)
+- AWS Lake Formation — service lesson available (Analytics)
+- Amazon EventBridge — service lesson available (Application Integration)
+- Amazon MQ — service lesson available (Application Integration)
+- Amazon SNS — service lesson available (Application Integration)
+- Amazon SQS — service lesson available (Application Integration)
+- AWS Step Functions — service lesson available (Application Integration)
+- AWS Budgets — service lesson available (Cloud Financial Management)
+- AWS Cost and Usage Report — service lesson available (Cloud Financial Management)
+- AWS Cost Categories — service lesson available (Cloud Financial Management)
+- AWS Cost Explorer — service lesson available (Cloud Financial Management)
+- Reserved Instances — service lesson available (Cloud Financial Management)
+- Savings Plans — service lesson available (Cloud Financial Management)
+- Amazon EC2 — service lesson available (Compute)
+- AWS Application Auto Scaling — service lesson available (Compute)
+- AWS Elastic Beanstalk — service lesson available (Compute)
+- AWS Fargate — service lesson available (Compute)
+- AWS Lambda — service lesson available (Compute)
+- AWS Local Zones — service lesson available (Compute)
+- AWS Outposts — service lesson available (Compute)
+- Amazon ECR — service lesson available (Containers)
+- Amazon ECS — service lesson available (Containers)
+- Amazon EKS — service lesson available (Containers)
+- Amazon Aurora — service lesson available (Database)
+- Amazon DocumentDB — service lesson available (Database)
+- Amazon DynamoDB — service lesson available (Database)
+- Amazon ElastiCache — service lesson available (Database)
+- Amazon Keyspaces — service lesson available (Database)
+- Amazon MemoryDB — service lesson available (Database)
+- Amazon Neptune — service lesson available (Database)
+- Amazon RDS — service lesson available (Database)
+- Amazon Timestream — service lesson available (Database)
+- AWS CDK — service lesson available (Developer Tools)
+- AWS CloudFormation — service lesson available (Developer Tools)
+- AWS CodeBuild — service lesson available (Developer Tools)
+- AWS CodeCommit — service lesson available (Developer Tools)
+- AWS CodeDeploy — service lesson available (Developer Tools)
+- AWS CodePipeline — service lesson available (Developer Tools)
+- AWS Distro for OpenTelemetry — service lesson available (Developer Tools)
+- AWS X-Ray — service lesson available (Developer Tools)
+- Amazon Bedrock — service lesson available (Machine Learning and Artificial Intelligence)
+- Amazon SageMaker AI — service lesson available (Machine Learning and Artificial Intelligence)
+- Amazon CloudWatch — service lesson available (Management and Governance)
+- AWS CloudTrail — service lesson available (Management and Governance)
+- AWS Compute Optimizer — service lesson available (Management and Governance)
+- AWS Config — service lesson available (Management and Governance)
+- AWS Control Tower — service lesson available (Management and Governance)
+- AWS Organizations — service lesson available (Management and Governance)
+- AWS Resilience Hub — service lesson available (Management and Governance)
+- AWS Resource Access Manager (AWS RAM) — service lesson available (Management and Governance)
+- Service Quotas — service lesson available (Management and Governance)
+- AWS Systems Manager — service lesson available (Management and Governance)
+- AWS Transform MGN (previously known as AWS Application Migration Service) — service lesson available (Migration and Transfer)
+- AWS Data Transfer Terminal — service lesson available (Migration and Transfer)
+- AWS DMS — service lesson available (Migration and Transfer)
+- AWS DataSync — service lesson available (Migration and Transfer)
+- AWS SCT — service lesson available (Migration and Transfer)
+- AWS Storage Gateway — service lesson available (Migration and Transfer)
+- AWS Transfer Family — service lesson available (Migration and Transfer)
+- AWS Transform — service lesson available (Migration and Transfer)
+- Amazon API Gateway — service lesson available (Networking and Content Delivery)
+- Amazon CloudFront — service lesson available (Networking and Content Delivery)
+- Amazon Route 53 — service lesson available (Networking and Content Delivery)
+- Amazon VPC — service lesson available (Networking and Content Delivery)
+- Amazon VPC Lattice — service lesson available (Networking and Content Delivery)
+- AWS Cloud WAN — service lesson available (Networking and Content Delivery)
+- AWS Direct Connect — service lesson available (Networking and Content Delivery)
+- AWS Global Accelerator — service lesson available (Networking and Content Delivery)
+- AWS Network Firewall — service lesson available (Networking and Content Delivery)
+- AWS PrivateLink — service lesson available (Networking and Content Delivery)
+- AWS Transit Gateway — service lesson available (Networking and Content Delivery)
+- AWS VPN — service lesson available (Networking and Content Delivery)
+- Elastic Load Balancing (ELB) — service lesson available (Networking and Content Delivery)
+- Amazon Cognito — service lesson available (Security, Identity, and Compliance)
+- Amazon GuardDuty — service lesson available (Security, Identity, and Compliance)
+- Amazon Inspector — service lesson available (Security, Identity, and Compliance)
+- Amazon Security Lake — service lesson available (Security, Identity, and Compliance)
+- Amazon Verified Permissions — service lesson available (Security, Identity, and Compliance)
+- AWS Certificate Manager (ACM) — service lesson available (Security, Identity, and Compliance)
+- AWS CloudHSM — service lesson available (Security, Identity, and Compliance)
+- AWS Directory Service — service lesson available (Security, Identity, and Compliance)
+- IAM — service lesson available (Security, Identity, and Compliance)
+- AWS KMS — service lesson available (Security, Identity, and Compliance)
+- AWS Secrets Manager — service lesson available (Security, Identity, and Compliance)
+- AWS Security Hub — service lesson available (Security, Identity, and Compliance)
+- AWS Shield — service lesson available (Security, Identity, and Compliance)
+- AWS Verified Access — service lesson available (Security, Identity, and Compliance)
+- AWS WAF — service lesson available (Security, Identity, and Compliance)
+- Amazon Data Lifecycle Manager — service lesson available (Storage)
+- Amazon EBS — service lesson available (Storage)
+- Amazon EFS — service lesson available (Storage)
+- Amazon FSx — service lesson available (Storage)
+- Amazon S3 — service lesson available (Storage)
+- AWS Backup — service lesson available (Storage)
+- AWS Elastic Disaster Recovery — service lesson available (Storage)
+- AWS Fault Injection Service — service lesson available (Testing and Resilience)

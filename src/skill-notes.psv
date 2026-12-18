@@ -1,0 +1,115 @@
+1.1.1|A queue buffers independent workers; a topic broadcasts; an event bus matches event attributes; a stream retains replayable records. Use message groups/partition keys for ordering and record a unique event ID before applying irreversible effects.
+1.1.2|Externalize sessions in DynamoDB or ElastiCache and files in S3. Any healthy instance can handle the next request, so scale and replace compute across AZs without losing local sessions.
+1.1.3|Ingest into Kinesis, trigger Lambda for light transformation, use Glue for catalog and bulk ETL, and Athena over partitioned S3. Choose based on processing volume, latency and replay needs.
+1.1.4|Step Functions Standard provides visible state transitions and callback patterns. Lambda durable functions can checkpoint application-defined multi-step logic. Select by integration, execution model and duration; make side effects idempotent.
+1.1.5|Create target event buses with resource policies, source rules and appropriate execution roles. Forward events selectively; avoid loops and define regional failure behavior and DLQs.
+1.1.6|ECS provides AWS-native orchestration, EKS preserves Kubernetes compatibility, and Fargate provides supported serverless task/pod capacity. Separate task identity, image storage, ingress and scaling.
+1.1.7|Use VPC Lattice for application-layer service networks across accounts/VPCs or ECS Service Connect within suitable ECS environments. Distinguish service discovery and authorization from general IP routing.
+1.1.8|Push images to ECR, scan with supported scanning/Inspector, enforce immutable tags or deploy by digest, expire obsolete images and replicate approved artifacts as required.
+1.1.9|Lambda concurrency manages simultaneous executions; ECS service scaling adjusts tasks; HPA adjusts pods while node autoscaling makes room for them. Check bottlenecks and quotas before raising limits.
+1.1.10|ALB routes HTTP requests by host/path, NLB handles layer-4 requirements, API Gateway manages API auth and throttling, and AWS Load Balancer Controller provisions load balancers for Kubernetes.
+1.1.11|Cache near users with CloudFront; use CloudFront Functions for lightweight viewer logic and Lambda@Edge for supported richer edge processing. Avoid unnecessary origin calls and respect event/runtime limits.
+1.1.12|API Gateway WebSocket APIs provide persistent bidirectional connections; store connection IDs, route messages to handlers and use a pub/sub backend for updates. Handle stale connections and backpressure.
+1.1.13|Silo tenants for stronger isolation; pool for efficiency with tenant-aware authorization, partition keys/row policies and encryption. Never trust tenant IDs supplied by clients without verifying identity.
+1.2.1|Use Bedrock for managed foundation-model inference. Choose centralized model access or per-account ownership based on isolation, IAM, cost attribution, networking and residency.
+1.2.2|Separate agent runtime, tool gateway, identity and memory. Grant narrow, auditable credentials to approved tools; validate tool inputs and put human approval before sensitive actions.
+1.2.3|SageMaker real-time endpoints for immediate predictions, asynchronous for queued long requests, serverless for supported intermittent inference, batch transform for offline predictions. Match latency and utilization.
+1.2.4|Ingest documents, chunk and embed them, store vectors, retrieve relevant authorized chunks and pass them to the model. Bedrock Knowledge Bases manages supported retrieval integrations; citations and evaluation matter.
+1.3.1|Use diverse Direct Connect links/locations for steady private connectivity and VPN for encrypted backup. BGP and route preference control failover; test both paths and capacity in failure.
+1.3.2|DataSync copies files/objects, Storage Gateway offers ongoing legacy storage access, Transfer Family provides managed partner transfer endpoints. Match protocol, sync schedule and verification.
+1.3.3|Expose modern API Gateway interfaces, use Lambda transformations, and preserve legacy broker protocol with Amazon MQ. Incrementally replace functions while maintaining contracts.
+1.3.4|Use Route 53 Resolver inbound endpoints for on-premises queries into AWS and outbound endpoints/rules for AWS queries to on-premises DNS. Use private hosted zones and avoid forwarding loops.
+1.3.5|Outposts places supported AWS infrastructure on premises; Local Zones extend near cities; ECS Anywhere and EKS Anywhere support external/container platforms with different management models.
+1.4.1|Peering gives direct pairwise routing, TGW gives hub routing across many networks, PrivateLink exposes specific services without broad routing. Account for overlapping CIDRs, authorization and route tables.
+1.4.2|Plan nonoverlapping CIDRs using IPAM, separate public/private/database subnets by AZ and set minimal routes; choose security groups and NACLs based on stateful/stateless needs.
+1.4.3|Network Firewall/GWLB inspect network traffic through deliberate symmetric routes; WAF evaluates web requests; Flow Logs observe metadata. Security groups restrict resource traffic and NACLs operate at subnet level.
+1.4.4|Dual stack permits gradual IPv6 adoption. IPv6 addresses are globally routable but security and routes enforce access; egress-only IGW supports outbound-only IPv6. Consider private compatibility and DNS.
+1.4.5|Route 53 latency/failover/weighted DNS routing has TTL implications; Global Accelerator uses static anycast IPs and health-aware traffic routing. CloudFront handles HTTP edge caching.
+1.5.1|Store data in S3, catalog with Glue, enforce governance using Lake Formation; query via Athena/Redshift Spectrum. Iceberg supports table metadata and ACID-oriented lakehouse operations.
+1.5.2|Kinesis or MSK for continuous replayable streams, Glue/EMR for batch transformation, Redshift for warehousing and AppFlow for supported SaaS ingestion. Choose latency and throughput trade-offs.
+1.5.3|RDS/Aurora for transactional SQL and joins; DynamoDB for key-driven access and elastic scale; Redshift for analytical SQL. Consider access patterns before selecting the engine.
+1.5.4|Multi-AZ protects against AZ failure; readers increase read throughput; Aurora Global Database and DynamoDB global tables address regional architectures with different consistency and failover models.
+1.5.5|S3 object storage for data lakes/archives, EBS AZ-local blocks, EFS shared NFS, FSx for specific file protocols and performance. Match latency, throughput, durability and access semantics.
+1.5.6|ElastiCache reduces database load for repeated reads/sessions; DAX accelerates compatible DynamoDB eventually consistent reads. Define cache keys, TTLs, invalidation and behavior on misses.
+1.5.7|Glue catalogs tables; Lake Formation governs cross-account table/column access; Clean Rooms enables restricted collaborative analytics without directly sharing raw datasets.
+2.1.1|Use IAM Identity Center with workforce federation, SAML or OIDC as applicable; SCIM provisions identities/groups. Permission sets map workforce access into accounts using temporary credentials.
+2.1.2|Cognito user pools authenticate app users; identity pools vend scoped AWS credentials. OAuth access tokens authorize routes; EKS Pod Identity supplies workload AWS credentials.
+2.1.3|Trust policy permits assuming a role, permission policy scopes action/resource. Use external IDs for third-party roles, session policies/boundaries to cap access and ABAC for tagged resource access.
+2.1.4|Combine resource/identity policies, SCP/RCP, endpoint conditions and organization restrictions; use IAM Access Analyzer to detect unintended external access. Verified Access evaluates application access context.
+2.1.5|IAM Roles Anywhere uses trusted X.509 certificates to obtain temporary role credentials for eligible external workloads. Avoid distributing permanent IAM access keys.
+2.2.1|Encrypt with KMS customer managed keys when key policy, rotation and audit control are needed. Envelope encryption protects data keys; grant needed KMS operations and test cross-account access.
+2.2.2|Use ACM with integrated TLS endpoints, Private CA for internal private trust, modern TLS policies and proper certificate validation. Place CloudFront certificates in us-east-1; ALB certificates in its Region.
+2.2.3|Choose CloudHSM if dedicated hardware and customer-managed cryptographic operations are required. Plan multi-AZ HSM availability and key/user backup; KMS often reduces effort.
+2.2.4|Inventory cryptographic dependencies and migration compatibility. ML-DSA is a signature algorithm and ML-KEM establishes shared keys; evaluate supported KMS capabilities and hybrid approaches against requirements.
+2.3.1|Organizations groups accounts into OUs; Control Tower establishes a governed landing zone and Account Factory standardizes provisioning. Isolate security, logs, network, workloads and management roles.
+2.3.2|Organization CloudTrail trails deliver API activity; Config aggregators collect state; CloudWatch aggregates operations; Security Lake/Security Hub consolidate security telemetry/findings. Protect AI invocation logs from sensitive-data exposure.
+2.3.3|RAM shares supported resources like Transit Gateway with accounts and OUs. Still configure resource permissions, participant IAM and routing. Shared subnets preserve separate resource ownership.
+2.3.4|SCP limits allowed actions by principals in member accounts; RCP limits access to supported resources. Both are maximum permissions guardrails and never grant permissions. Explicit deny wins.
+2.3.5|Config rules detect drift, conformance packs group controls, Security Hub CSPM aggregates control findings; automate safe remediation through Systems Manager where justified.
+2.3.6|Inspector finds supported software vulnerabilities and image risks; Systems Manager Patch Manager schedules OS patches with maintenance windows and reporting. Scan images before deployment and patch based on risk.
+2.4.1|Match encryption, least privilege, network paths, immutable logs, retention and key management to classification. Verify both resource and KMS permissions and failure behavior.
+2.4.2|Data sovereignty includes legal jurisdiction and access restrictions beyond storage location. Restrict services/Regions and cross-border access, map replication/backups and validate provider controls.
+2.4.3|Protect centralized CloudTrail logs and required data events; configure model invocation logging where supported, redact sensitive inputs, limit access and enforce retention.
+2.4.4|Define allowed Regions for data at rest and in transit; deny unauthorized deployments where appropriate, and review backups, global services and cross-Region inference exceptions.
+2.4.5|AWS Artifact provides AWS compliance reports and agreements; combine with customer-specific Config/CloudTrail evidence. AWS certification does not automatically certify your workload.
+2.4.6|Identify assets, trust boundaries and threat scenarios; evaluate likelihood/impact, select preventive, detective and recovery controls, then test assumptions and document remaining risk.
+2.5.1|Use Bedrock Guardrails to filter supported harmful content, sensitive data and denied topics. Evaluate false positives and bypass risks. Guardrails do not enforce data authorization.
+2.5.2|Assign agent identities and scoped tool permissions; separate tenant data and credentials, validate tool input, audit tool calls and use controlled egress. Do not give model broad human privileges.
+2.5.3|Use a durable workflow with a task-token callback for human approval, timeout and failure handling. Sensitive operations should execute only after an authorized decision, not merely a model suggestion.
+3.1.1|Match stable eligible spend to Savings Plans/RIs; Spot to interruption-tolerant work; On-Demand to variable needs; capacity reservations to capacity assurance. Commitment and capacity are distinct.
+3.1.2|Compare compatible Graviton instances, serverless request/duration billing and Step Functions Standard state transitions versus Express duration/request costs. Estimate under the actual workload profile.
+3.1.3|Use Compute Optimizer and measured utilization for rightsizing, target tracking for load, scheduled scaling for known peaks and Fargate Spot for interruptible tasks. Validate latency and headroom.
+3.1.4|Choose model size/quality, caching eligible repeated prefixes and batch/asynchronous inference where latency permits. Compare provisioned throughput to on-demand under the actual utilization.
+3.2.1|CloudFront cache reduces origin traffic, Origin Shield consolidates misses and origin failover improves resilience for supported requests. Correct cache keys preserve personalized content privacy.
+3.2.2|Use S3/DynamoDB gateway endpoints when appropriate, compare interface endpoint costs to NAT, keep chatty workloads AZ-aware, and quantify cross-AZ and inter-Region transfer.
+3.2.3|Replicate only data needed for resilience/compliance; choose S3 CRR or DynamoDB global tables according to access patterns and recovery objectives. Assess transfer, request and duplicate storage cost.
+3.2.4|Calculate TGW attachment/data processing and PrivateLink endpoint-hour/data charges along with NAT and inter-AZ traffic. Compare topology and security needs, not just headline pricing.
+3.2.5|Use supported Bedrock inference profiles for capacity across permitted Regions. Check pricing, routing and residency; avoid cross-Region transfer if it violates constraints.
+3.3.1|Define mandatory business-unit, environment and project tags, activate cost allocation tags in billing and ensure owners tag resources early. Handle shared and untaggable resources explicitly.
+3.3.2|Use Cost Explorer for trends and quick filtering; export CUR/Data Exports to S3 for detailed Athena analytics, chargeback and custom reporting.
+3.3.3|Tag policies standardize supported values; SCP request-tag conditions prevent selected unsupported creations; Config detects missing tags and may remediate. Controls differ by service.
+3.3.4|Showback reports usage; chargeback assigns financial cost. Use categories and split allocation for shared infrastructure, meter Bedrock token usage per workload and define a transparent rule.
+3.3.5|Budgets monitor thresholds/forecasts and notify; Cost Anomaly Detection identifies unusual patterns. Billing alerts are delayed and do not guarantee a spending cap.
+3.4.1|Use S3 Lifecycle transitions, Intelligent-Tiering for uncertain access and Glacier classes when retrieval delays acceptable; EFS lifecycle moves eligible files. Account for minimum durations and retrieval charges.
+3.4.2|Choose gp3 for independently provisioned IOPS/throughput when appropriate; io2 for higher performance/durability requirements; monitor demand. Do not confuse storage size with actual IOPS need.
+3.4.3|DynamoDB on-demand for irregular traffic, provisioned with scaling for predictable utilization; RDS reserved capacity and Aurora Serverless/I/O-Optimized according to workload and cost structure.
+3.4.4|Define recovery objectives then use backup plans, retention/cold storage where supported and EBS snapshot lifecycle. Do not delete essential recovery points merely to lower costs.
+3.4.5|Filter unnecessary logs, use appropriate retention and S3 archives, manage metric cardinality, sampling and aggregation. Preserve evidence needed for security and troubleshooting.
+4.1.1|Inventory applications, dependencies, data volumes and business criticality; group into waves, choose target patterns and establish landing zone, cutover tests and rollback criteria.
+4.1.2|Rehost servers using Transform MGN continuous replication to staging, test launches, cutover and validation. Rehosting minimizes application change, but leaves operational responsibilities.
+4.1.3|Use DMS full load plus CDC for low downtime database migrations, SCT/schema conversion for heterogeneous engines; DataSync for files and objects. Reconcile source and target counts.
+4.1.4|Replatform to RDS or Aurora for managed DB, ECS for containers or Lambda for suitable event-driven work. Minimize modifications while reducing OS/platform management.
+4.1.5|Use strangler fig: place a facade in front of legacy app, route selected functions to new services, gradually replace dependencies. Use events/interfaces and rollback to minimize disruption.
+4.1.6|Assess supported modernization tooling such as AWS Transform, validate generated code and schema, test functional equivalence and migrate by waves. Refactor only when business benefit justifies risk.
+4.2.1|RTO is maximum acceptable recovery time and RPO maximum acceptable data loss in time. Choose backup/restore, pilot light, warm standby or active-active from objectives, cost and complexity.
+4.2.2|Elastic Disaster Recovery continuously replicates server disks to staging; launch recovery instances, test failback and validate dependencies. Preserve independent immutable backups.
+4.2.3|Define critical application dependencies and resilience policy in Resilience Hub; create Systems Manager runbooks with ownership, triggers and recovery verification.
+4.2.4|Replicate state and artifacts to another Region, establish capacity and routing readiness. Route 53 health checks, Global Accelerator and ARC support failover; validate data consistency and split-brain controls.
+4.2.5|Set target RTO/RPO and steady state, rehearse restore/failover, measure data loss and elapsed recovery, fix gaps; assess with Resilience Hub and test controlled failures.
+4.2.6|Deploy separate regional/AZ-aware EKS/ECS capacity, replicate images/config and state, use health-aware routing. Clusters alone do not protect stateful data.
+4.3.1|Use AWS Backup organization policies and cross-account backup vaults, restrictive vault policies and supported KMS configurations. Restore drills prove usable backups.
+4.3.2|Run safe recovery experiments with FIS and alarms, validate Route 53 checks/routing, measure user-visible downtime against RTO. Avoid testing uncontrolled failures in production.
+4.3.3|Remove single points, use AZ redundancy, independent queues, external state, load balancer/Auto Scaling health checks and circuit breakers. Design dependency failures explicitly.
+4.3.4|Object Lock retains protected S3 versions, EBS snapshot lock protects snapshots and Backup Vault Lock enforces retention. Use separated accounts and restrict access; replication alone can copy corruption.
+4.3.5|Define an observable steady-state hypothesis, scope FIS targets to a small blast radius, specify stop conditions and approval, test and compare metrics before expansion.
+5.1.1|CloudFormation templates declare desired resources; CDK code synthesizes templates. Version infrastructure and review change sets; use idempotent controlled deploys.
+5.1.2|Use CloudFormation Hooks or CDK aspects for checks before deployment, SCPs for preventive boundaries and Config to detect/remediate drift. Validate at the appropriate lifecycle stage.
+5.1.3|Retrieve secrets at runtime or via supported dynamic references from Secrets Manager/Parameter Store; ensure deploy roles can decrypt. Never store secrets in Git, templates or outputs.
+5.1.4|CloudFormation StackSets deploy a common template across accounts/Regions, often with Organizations integration. Set concurrency, failure tolerance and account targets; test one wave first.
+5.2.1|Source triggers CodePipeline, CodeBuild compiles/tests, CodeDeploy or CloudFormation deploys. Separate artifact storage, environment roles, gates and rollback.
+5.2.2|Scan dependencies and ECR images with appropriate Inspector integration, sign approved artifacts, verify signatures and enforce deployment by immutable digest. Gate on policy thresholds.
+5.2.3|Store encrypted artifacts and grant destination deployment roles narrowly scoped access to source artifact/KMS keys. Promote tested artifacts instead of rebuilding each environment.
+5.2.4|Bedrock Evaluations assesses supported model/app output quality; use representative test sets, safety criteria and regression thresholds before promoting versions.
+5.2.5|Blue/green swaps environments, canary shifts a small percentage first, rolling replaces in batches. Use metrics, health checks and rollback; verify DB compatibility during releases.
+5.3.1|Metrics measure trends, logs capture events, traces link requests across dependencies. Instrument using OpenTelemetry and export to CloudWatch/X-Ray; sample and protect sensitive data.
+5.3.2|Use Container Insights for supported ECS/EKS metrics and logs, track resource saturation, pod/task readiness, errors and restarts. Correlate with node capacity and service-level metrics.
+5.3.3|Use CloudWatch cross-account subscriptions and central destinations, secure delivery to S3 archive with role/KMS policies and lifecycle. Separate audit evidence from application logs.
+5.3.4|CloudWatch alarms evaluate metrics and notify SNS or trigger supported automation; choose thresholds, missing-data treatment and actions carefully. Deduplicate alerts and route critical incidents.
+5.3.5|Track inference latency, errors, throttling, token cost, quality drift and agent tool failures. Use appropriate model/agent evaluations and sampled telemetry with access/retention controls.
+5.3.6|Synthetics runs scripted checks proactively; RUM measures actual user browser experience. Use both where appropriate to distinguish backend reliability from real-world client behavior.
+5.3.7|A service-level indicator measures performance; SLO defines target over a window. Error budget is tolerated failures; alert on sustained burn rate and use Application Signals where supported.
+5.4.1|Monitor saturation and health, use Service Quotas for capacity planning, EventBridge routes alarms/events to runbooks. Include human approval for irreversible remediation.
+5.4.2|Circuit breaker stops calls to failing dependency, bulkhead isolates failures, rate limits cap traffic and exponential backoff with jitter avoids retry storms. Bound attempts and use idempotency.
+5.4.3|Target tracking maintains a metric, step scaling reacts to threshold bands, scheduled scaling anticipates known changes, predictive scaling forecasts suitable patterns. Test min/max and cooldowns.
+5.4.4|ASGs replace unhealthy EC2 instances, ECS services replace failed tasks and Lambda retry policies recover supported invocations. Protect state externally and manage DLQs to avoid repeated harmful effects.
+5.4.5|Systems Manager Automation runbooks codify patching, remediation and scaling with limited IAM, parameters, approvals, monitoring and rollback. Regularly test versioned runbooks.
